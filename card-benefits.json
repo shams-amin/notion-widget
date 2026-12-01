@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-23",
- "verified": "2026-11-23",
- "method": "Quarterly re-audit 2026-11-23: full sweep of every row against issuer pages only (creditcards.chase.com, chase.com, media.chase.com, marriott.chase.com, static.chasecdn.com Guide to Benefits, southwest.com, help.doordash.com, americanexpress.com incl. newsroom, Venue Collection enrollment page and governing terms, delta.com/resbizbenefitterms, marriott.com, capitalone.com + Guide to Benefits). 226 of 227 rows re-verified 11/23; CSR Business $250 select hotels left at its 11/10 date (no Business-card terms published). Changes: none in value; filled in United Quest trip-protection figures; re-found Reserved by Sapphire terms; added Resy Rewards +4x (Biz Gold, Biz Plat); IHG source URLs updated to redirect targets; Delta Reserve Biz Resy src2 -> delta.com/resbizbenefitterms. Prior: Quarterly re-audit 2026-11-17: full sweep of every row against issuer pages only (creditcards.chase.com, chase.com, media.chase.com, marriott.chase.com, southwest.com, ihg.com, help.doordash.com, americanexpress.com incl. Venue Collection enrollment page and governing terms, delta.com/resbizbenefitterms, hilton.com, marriott.com, capitalone.com incl. transfer-partner page, lounge terms and Guide to Benefits). Changes: Amex Venue Collection offer extended to 1/5/27 and becomes an ongoing per-card benefit from 1/6/27 (5 Amex cards); CSR Biz Google Workspace credit extended through 12/31/29; Hyatt + Hyatt Biz pages now print two-tier DoorDash wording; added record gaps Ritz Platinum Elite at $75k and SW Performance Business 25% inflight. Rows not re-confirmed keep their prior verified date. Prior: Quarterly re-audit 2026-11-10: full sweep of every row against issuer pages only (creditcards.chase.com, chase.com, media.chase.com, marriott.chase.com, southwest.com incl. /rapid-rewards/2027, ihg.com, hyatt.com, help.doordash.com, americanexpress.com incl. governing terms, delta.com/resbizbenefitterms, hilton.com, marriott.com, capitalone.com incl. transfer-partner page and Guide to Benefits). Changes: Capital One adds Copa (2:1.5); The Edit adds vacation homes from 1/1/27 (CSR, CSR Biz); CSR sweepstakes entry closed. Rows not re-confirmed keep their prior verified date. Prior: Quarterly re-audit 2026-11-03: full sweep of every row against issuer pages only (creditcards.chase.com, chase.com incl. Sapphire 10th-anniversary and DoorDash terms pages, media.chase.com, marriott.chase.com, southwest.com incl. /rapid-rewards/2027, ihg.com, newsroom.hyatt.com, help.doordash.com, americanexpress.com product/benefit/travel pages, delta.com, hilton.com, marriott.com, capitalone.com incl. Guide to Benefits) by four parallel per-issuer agents against the 10/27 build; changes spot-checked by the orchestrator. ISSUER CHANGES: Southwest retires Companion Pass qualifying points 12/31",
+ "updated": "2026-11-30",
+ "verified": "2026-11-30",
+ "method": "Quarterly re-audit 2026-11-30: full sweep of every row against issuer pages only (creditcards.chase.com, chase.com, sites.chase.com Pricing & Terms, media.chase.com, marriott.chase.com, static.chasecdn.com Guide to Benefits, southwest.com, americanexpress.com incl. newsroom, current en-us terms pages and Venue Collection enrollment page, delta.com/resbizbenefitterms, capitalone.com + transfer, lounge and Guide to Benefits). 222 rows re-verified 11/30; 5 kept at prior dates (CSR Business $250 select hotels - no Business terms; Hyatt/Hyatt Biz early award access - newsroom.hyatt.com 403; Hyatt/Hyatt Biz Instacart - partner-only). Changes: none in value, cadence or fee. Record gaps filled: CSR Business Visa Infinite car rental privileges; Hyatt Business and IHG Business travel & purchase protections. Amex src2 terms links moved to /en-us/credit-cards/apply/terms/business/prospect/... (old /us/ card-application URLs now 404). Prior: Quarterly re-audit 2026-11-23: full sweep of every row against issuer pages only (creditcards.chase.com, chase.com, media.chase.com, marriott.chase.com, static.chasecdn.com Guide to Benefits, southwest.com, help.doordash.com, americanexpress.com incl. newsroom, Venue Collection enrollment page and governing terms, delta.com/resbizbenefitterms, marriott.com, capitalone.com + Guide to Benefits). 226 of 227 rows re-verified 11/23; CSR Business $250 select hotels left at its 11/10 date (no Business-card terms published). Changes: none in value; filled in United Quest trip-protection figures; re-found Reserved by Sapphire terms; added Resy Rewards +4x (Biz Gold, Biz Plat); IHG source URLs updated to redirect targets; Delta Reserve Biz Resy src2 -> delta.com/resbizbenefitterms. Prior: Quarterly re-audit 2026-11-17: full sweep of every row against issuer pages only (creditcards.chase.com, chase.com, media.chase.com, marriott.chase.com, southwest.com, ihg.com, help.doordash.com, americanexpress.com incl. Venue Collection enrollment page and governing terms, delta.com/resbizbenefitterms, hilton.com, marriott.com, capitalone.com incl. transfer-partner page, lounge terms and Guide to Benefits). Changes: Amex Venue Collection offer extended to 1/5/27 and becomes an ongoing per-card benefit from 1/6/27 (5 Amex cards); CSR Biz Google Workspace credit extended through 12/31/29; Hyatt + Hyatt Biz pages now print two-tier DoorDash wording; added record gaps Ritz Platinum Elite at $75k and SW Performance Business 25% inflight. Rows not re-confirmed keep their prior verified date. Prior: Quarterly re-audit 2026-11-10: full sweep of every row against issuer pages only (creditcards.chase.com, chase.com, media.chase.com, marriott.chase.com, southwest.com incl. /rapid-rewards/2027, ihg.com, hyatt.com, help.doordash.com, americanexpress.com incl. governing terms, delta.com/resbizbenefitterms, hilton.com, marriott.com, capitalone.com incl. transfer-partner page and Guide to Benefits). Changes: Capital One adds Copa (2:1.5); The Edit adds vacation homes from 1/1/27 (CSR, CSR Biz); CSR sweepstakes entry closed. Rows not re-confirmed keep their prior verified date. Prior: Quarterly re-audit 2026-11-03: full sweep of every row against issuer pages only (creditcards.chase.com, chase.com incl. Sapphire 10th-anniversary and DoorDash terms pages, media.chase.com, marriott.chase.com, southwest.com incl. /rapid-rewards/2027, ihg.com, newsroom.hyatt.com, help.doordash.com, americanexpress.com product/benefit/travel pages, delta.com, hilton.com, marriott.com, capitalone.com incl. Guide to Benefits) by four parallel per-issuer agents against the 10/27 build; changes spot-checked by the orchestrator. ISSUER CHANGES: Southwest retires Companion Pass qualifying points 12/31",
  "cards": [
   {
    "id": "csr",
@@ -19,7 +19,7 @@
      "how": "Automatic on any travel purchase each account-anniversary year. Credited purchases earn no points.",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "The Edit $500 hotel credit",
@@ -32,7 +32,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "changed 1/1/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$250 select Chase Travel hotels credit",
@@ -45,7 +45,7 @@
      "src": "https://www.chase.com/sapphire-cards/personal/reserve",
      "sk": "issuer",
      "flag": "stated end 12/31/26",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"
     },
     {
@@ -60,7 +60,7 @@
      "sk": "issuer",
      "flag": "term thru 6/30/2030; Chase now says 400+ restaurants (was 275+, observed 11/3/26); 60-day grace unsupported",
      "src2": "https://www.chase.com/sapphire-cards/personal/reserve",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$300 StubHub / viagogo credit",
@@ -73,7 +73,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "ends 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "DoorDash $35/mo promos",
@@ -86,7 +86,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "\ud83d\udd3c enhanced 10/1/26: $25\u2192$35/mo, through 12/31/29",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://www.chase.com/digital/resources/terms-of-use/csr-doordash"
     },
     {
@@ -99,7 +99,7 @@
      "how": "Complimentary DashPass (Chase values at $120/yr). EXTENDED 10/1/26: ACTIVATE BY 12/31/29 (was 12/31/27). Terms: complimentary DashPass \"from activation until December 31, 2029 or for 12 months, whichever is longer.\" One DashPass per DoorDash account -- pick which card feeds each account.",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://www.chase.com/digital/resources/terms-of-use/csr-doordash",
      "flag": "activate by 12/31/29"
     },
@@ -114,7 +114,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "ends 9/30/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Peloton $10/mo membership credit",
@@ -127,7 +127,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "ends 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Apple TV+ & Apple Music subscriptions",
@@ -140,7 +140,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "ACTIVATE by 6/22/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck / NEXUS",
@@ -152,7 +152,7 @@
      "how": "Up to $120 every 4 years for the application fee charged to the card. Automatic.",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Sapphire Lounges + Priority Pass Select",
@@ -164,7 +164,7 @@
      "how": "Chase Sapphire Lounges + 1,300+ Priority Pass lounges (you + 2 guests) + Air Canada Maple Leaf Lounges and Caf\u00e9s. NO enrollment needed \u2014 Chase: \"Primary cardmembers and any authorized users will have their Priority Pass Select membership automatically activated.\" AUs ($195) get their own access. \u26a0\ufe0f CORRECTED 8/31/26 \u2014 Air Canada is 1 GUEST, not 2, and carries conditions we never recorded: \"Eligible cardmembers are granted complimentary access for themselves and 1 guest each to Air Canada's network of Maple Leaf Lounges and Air Canada Caf\u00e9s\u2026 Air Canada Signature Suites and all lounges located in Montr\u00e9al (YUL) are excluded.\" Additional guests cost $59 per guest per visit. Access also requires \"departing on a Star Alliance member airline flight.\" The 2-guest allowance applies to Priority Pass and Sapphire Lounges ONLY. Additional Priority Pass guests beyond 2: Chase: \"For any additional guests, your card will be charged $27 per guest, per visit.\" (added 11/3/26)",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "IHG Platinum Elite status",
@@ -177,7 +177,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "new",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$75k/yr spend tier",
@@ -189,7 +189,7 @@
      "how": "$75k calendar spend: IHG Diamond, Hyatt Explorist, Southwest A-List, $500 Southwest Chase Travel credit, $250 Shops at Chase credit.",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -201,7 +201,7 @@
      "how": "8x Chase Travel (incl. Edit); 4x flights + hotels direct; 3x dining; 5x Lyft (thru 9/30/27); 1x other.",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "UR transfers + Points Boost",
@@ -213,7 +213,7 @@
      "how": "1:1 to partners. CSR keeps Hyatt 1:1 -- the 4:3 cut (announced 6/15/26; immediate for accounts opened on/after that date, 10/1/26 for earlier accounts) hit Sapphire Preferred / Ink Business Preferred / Ink Plus / Corporate Flex only. Points Boost up to 2x on select Chase Travel; base 1c. \ud83c\udd95 NEW REDEMPTION CHANNEL ADDED 9/21/26 \u2014 \"Invest Your Points\", published by Chase 2026-09-16 (two days after the 9/14 baseline). Redeem Ultimate Rewards points for cash into a J.P. Morgan Self-Directed Investing account or a taxable advisory account, managed in-app. Found independently by two agents. Card scope, verbatim: \"Ultimate Rewards points-earning cards include the Chase Freedom, Chase Ink and Chase Sapphire card portfolios.\" \u26a0\ufe0f NOT PRICED AND NOT FULLY SCOPED \u2014 the release publishes no cents-per-point rate (\"cent\" = 0, \"per point\" = 0, \"minimum\" = 0) and enumerates no eligible-card list; it says \"eligible cardmembers\" and the portfolio sentence is about which cards EARN Ultimate Rewards. So treat Sapphire inclusion as likely-but-unconfirmed and the value as unknown. Recorded as a redemption note, deliberately NOT a dollar-valued benefit row and NOT in the dashboard credit total. Source: media.chase.com/news/chase-expands-ultimate-rewards-with-new-invest-your-points-feature. Almost certainly a worse use of points than transfers \u2014 do not let a cash-out channel anchor your valuation.",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Primary rental CDW + trip protections",
@@ -225,7 +225,7 @@
      "how": "Primary CDW to $75k. Trip cancel/interrupt $10k/person, $20k/trip; delay 6+hrs $500; $1M travel accident; $100k evac.",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Reserve Travel Designers",
@@ -237,7 +237,7 @@
      "how": "Chase builds and books a custom itinerary for you. Chase values the service at \"up to $300 per trip.\" Per-trip and uncapped, so deliberately NOT counted in the fixed-credit dashboard total. Pre-existing benefit that was missing from this dataset -- not a new August 2026 addition.",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "The Edit \u2014 on-property benefits",
@@ -248,7 +248,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "added 8/24/26 \u00b7 \ud83c\udd95 vacation homes join The Edit 1/1/27 ($150 in-stay credit, 4-night min)",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://media.chase.com/news/chase-travel-unveils-27-trips-to-take-in-2027"
     },
     {
@@ -260,7 +260,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "added 8/24/26; amount $7.50 \u2192 $8.00, observed 9/8/26 \u2014 CSP still $7.50",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Return Protection",
@@ -271,7 +271,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "added 8/24/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Events and experiences access",
@@ -282,7 +282,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "added 8/24/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Reserved by Sapphire",
@@ -295,7 +295,7 @@
      "src": "https://www.chase.com/sapphire-cards/personal/reserve",
      "sk": "issuer",
      "flag": "re-verified 11/23/26 (disclosure footnote on chase.com Reserve page)",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "10th-anniversary Chase Offers (one-time)",
@@ -308,7 +308,7 @@
      "src": "https://www.chase.com/sapphire-cards/reserve-tenth-anniversary",
      "sk": "issuer",
      "flag": "\u23f0 remaining offers by 12/14/26 (IHG leg expired 10/16)",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "10th-anniversary sweepstakes (10M points)",
@@ -322,7 +322,7 @@
      "sk": "issuer",
      "flag": "\u26d4 entry closed 11/6/26 5pm ET \u2014 now in judging; public vote 12/23/26\u20131/5/27",
      "ends": "2026-11-06",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://celebrating10yearsofsapphirereserve.chase.com/official-rules"
     }
    ]
@@ -343,7 +343,7 @@
      "how": "Automatic on travel purchases each account-anniversary year.",
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "The Edit $500 hotel credit",
@@ -356,7 +356,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "\ud83c\udd95 doubles to $1,000/yr from 1/1/2027 (announced by 9/28/26)",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$250 select Chase Travel hotels credit",
@@ -382,7 +382,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "ends 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$200 Google Workspace credit",
@@ -395,7 +395,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "ends 12/31/29 (extended from 12/31/27, observed 11/17/26)",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$100 GiftCards.com credit",
@@ -408,7 +408,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "ends 10/31/28",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "DoorDash $25/mo promos",
@@ -421,7 +421,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "ends 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Complimentary DashPass",
@@ -433,7 +433,7 @@
      "how": "Complimentary DashPass, minimum one year from activation; ACTIVATE BY 12/31/27. DoorDash's own FAQ says to create a second account (different email) to stack with a personal Sapphire card.",
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Lyft $10/mo in-app credit",
@@ -446,7 +446,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "ends 9/30/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck / NEXUS",
@@ -458,7 +458,7 @@
      "how": "Up to $120 every 4 years for the application fee charged to the card.",
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Sapphire Lounges + Priority Pass Select",
@@ -470,7 +470,7 @@
      "how": "Same lounge network as personal; you + 2 guests. \u26a0\ufe0f CORRECTED 8/24/26: auto-activated, no enrollment \u2014 Chase: \"The authorizing officer will have their Priority Pass Select membership automatically activated. Authorized users... such as employees, are not eligible for this benefit.\" Employee cardmembers are NOT covered (they enter as your guests). Additional Priority Pass guests beyond 2: Chase: \"For any additional guests, your card will be charged $27 per guest, per visit.\" (added 11/3/26)",
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "IHG Platinum Elite status",
@@ -483,7 +483,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "new",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$120k/yr spend tier",
@@ -495,7 +495,7 @@
      "how": "$120k calendar spend: Hyatt Explorist, IHG Diamond, Southwest A-List, up to $500 Southwest credit + $500 Shops at Chase.",
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -507,7 +507,7 @@
      "how": "8x Chase Travel; 4x flights + hotels direct; 3x social/search ads; 5x Lyft (thru 9/30/27); 1x other. No dining bonus. Free employee cards. \ud83c\udd95 NEW DATED ITEM 9/21/26 \u2014 THE 3x SOCIAL/SEARCH ADS CATEGORY GETS A $1,000,000 ANNUAL CAP ON 2026-11-15. Orchestrator-verified verbatim: \"Until November 14, 2026, you'll earn 3 points for each $1 spent on purchases made in the following rewards category: social media and search engine advertising. Starting November 15, 2026, you'll earn 3 points total for each $1 of the first $1,000,000 spent each account anniversary year on purchases made in the social media and search engine advertising rewards category... After $1,000,000 is spent on purchases made in this category each account anniversary year, you go back to earning 1 point for each $1 spent, with no maximum.\" Chase defines the clock: \"'Account anniversary year' means November 15, 2026 through the first statement date after your account open date anniversary, and the 12 monthly billing cycles after your account open date anniversary each year after that.\" Counts: \"$1,000,000\" = 3, \"November 15, 2026\" = 2, \"November 14, 2026\" = 1, \"social media and search engine advertising\" = 3. \u26a0\ufe0f We cannot date when Chase published this \u2014 the page carries no content-revision stamp, so \"new since 9/14\" is NOT established; it may be a long-standing clause we never captured. It is new to OUR record either way. $1M cap in effect since 11/15/26 (transition clause removed from terms 11/23/26: \"'Account anniversary year' means November 15, 2026 through the first statement date after your account open date anniversary\").",
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "UR transfers + Points Boost",
@@ -519,7 +519,7 @@
      "how": "1:1 to UR partners incl. Hyatt -- the 6/15/26 Hyatt 4:3 cut excludes both Reserves (hit CSP/Ink only). Points Boost up to 2x. \ud83c\udd95 NEW REDEMPTION CHANNEL ADDED 9/21/26 \u2014 \"Invest Your Points\", published by Chase 2026-09-16 (two days after the 9/14 baseline). Redeem Ultimate Rewards points for cash into a J.P. Morgan Self-Directed Investing account or a taxable advisory account, managed in-app. Found independently by two agents. Card scope, verbatim: \"Ultimate Rewards points-earning cards include the Chase Freedom, Chase Ink and Chase Sapphire card portfolios.\" \u26a0\ufe0f NOT PRICED AND NOT FULLY SCOPED \u2014 the release publishes no cents-per-point rate (\"cent\" = 0, \"per point\" = 0, \"minimum\" = 0) and enumerates no eligible-card list; it says \"eligible cardmembers\" and the portfolio sentence is about which cards EARN Ultimate Rewards. So treat Sapphire inclusion as likely-but-unconfirmed and the value as unknown. Recorded as a redemption note, deliberately NOT a dollar-valued benefit row and NOT in the dashboard credit total. Source: media.chase.com/news/chase-expands-ultimate-rewards-with-new-invest-your-points-feature. Almost certainly a worse use of points than transfers \u2014 do not let a cash-out channel anchor your valuation.",
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Primary CDW (business) + cell phone protection",
@@ -531,7 +531,7 @@
      "how": "Primary CDW on business rentals to $75k. Cell phone: $1,000/claim, 3 claims/12mo, $100 deductible, bill paid with card.",
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Reserve Travel Designers",
@@ -543,7 +543,7 @@
      "how": "Chase builds and books a custom itinerary for you, and \"No travel agency fees will be assessed for reservations made through Reserve Travel Designers.\" Covered on this card \u2014 Chase: \"The Reserve Travel Designer program is provided as exclusive benefit for Chase Sapphire Reserve primary cardmembers and Chase Sapphire Reserve for Business authorizing officers.\" \u26a0\ufe0f CORRECTED 8/24/26: the \"up to $300 per trip\" valuation appears on the PERSONAL page only \u2014 the business page carries the benefit without the valuation. Per-trip and uncapped either way, so deliberately NOT counted in the fixed-credit dashboard total. Caveat: bookings via FROSCH by Chase Travel, Valerie Wilson Travel by Chase Travel or Frosch International Travel LLC do not earn 8x.",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "The Edit \u2014 on-property benefits",
@@ -554,7 +554,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "added 8/24/26 \u00b7 \ud83c\udd95 vacation homes join The Edit 1/1/27 ($150 in-stay credit, 4-night min)",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://media.chase.com/news/chase-travel-unveils-27-trips-to-take-in-2027"
     },
     {
@@ -566,7 +566,20 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
      "sk": "issuer",
      "flag": "src corrected 8/31/26 \u2014 eligibility text is on the PERSONAL page",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
+    },
+    {
+     "n": "Visa Infinite car rental privileges (Avis / Hertz / National)",
+     "t": "perk",
+     "v": 0,
+     "pp": 0,
+     "cad": "ongoing",
+     "enroll": false,
+     "how": "Pre-existing omission, not a new launch. Avis up to 30% off base rates + auto Preferred Plus; Hertz Gold Plus Rewards privileges for Visa Infinite cardholders; National up to 25% off + complimentary Emerald Club Executive. Discounts only; no dashboard dollars. Not shown on personal CSR/CSP pages.",
+     "src": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
+     "sk": "issuer",
+     "flag": "added 11/30/26 (record gap)",
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -587,7 +600,7 @@
      "src": "https://media.chase.com/news/Meet-the-New-Chase-Sapphire-Preferred",
      "sk": "issuer",
      "flag": "changed 6/15/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck / NEXUS",
@@ -600,7 +613,7 @@
      "src": "https://media.chase.com/news/Meet-the-New-Chase-Sapphire-Preferred",
      "sk": "issuer",
      "flag": "new 6/15/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Apple TV (1 year)",
@@ -613,7 +626,7 @@
      "src": "https://media.chase.com/news/Meet-the-New-Chase-Sapphire-Preferred",
      "sk": "issuer",
      "flag": "activate by 12/31/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "DoorDash $10/mo non-restaurant promo",
@@ -626,7 +639,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
      "sk": "issuer",
      "flag": "ends 12/31/29 (extended 10/1/26)",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://www.chase.com/digital/resources/terms-of-use/sapphire-doordash"
     },
     {
@@ -639,7 +652,7 @@
      "how": "Complimentary DashPass, minimum one year from activation; ACTIVATE BY 12/31/29 (extended from 12/31/27, 10/1/26). One DashPass per DoorDash account.",
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
      "sk": "issuer",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://www.chase.com/digital/resources/terms-of-use/sapphire-doordash",
      "flag": "activate by 12/31/29"
     },
@@ -654,7 +667,7 @@
      "src": "https://media.chase.com/news/Meet-the-New-Chase-Sapphire-Preferred",
      "sk": "issuer",
      "flag": "ended 10/1/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "UR transfers \u2014 Hyatt drops to 4:3",
@@ -668,7 +681,7 @@
      "sk": "issuer",
      "flag": "4:3 in effect since 10/1/26",
      "src2": "https://www.chase.com/sapphire-cards/personal/preferred",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -681,7 +694,7 @@
      "src": "https://media.chase.com/news/Meet-the-New-Chase-Sapphire-Preferred",
      "sk": "issuer",
      "flag": "changed 6/15/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Emergency evacuation coverage",
@@ -694,7 +707,7 @@
      "src": "https://media.chase.com/news/Meet-the-New-Chase-Sapphire-Preferred",
      "sk": "issuer",
      "flag": "new 6/15/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Points Boost (up to 1.5x)",
@@ -706,7 +719,7 @@
      "how": "Up to 1.5x redemption value on top-booked hotels and flights through Chase Travel. Lower than the Reserves' up-to-2x tier -- the tier difference is the main redemption gap between CSP and CSR.",
      "sk": "issuer",
      "src": "https://www.chase.com/sapphire-cards/personal/preferred",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Apple One $8.00/mo discount",
@@ -717,7 +730,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
      "sk": "issuer",
      "flag": "$7.50 \u2192 $8.00 (observed 10/13/26)",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "5x Peloton (equipment over $150)",
@@ -728,7 +741,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
      "sk": "issuer",
      "flag": "ends 12/31/27 \u00b7 capped at $5,000 of purchases (25,000 pts)",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "5x Lyft",
@@ -739,7 +752,7 @@
      "src": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
      "sk": "issuer",
      "flag": "ends 9/30/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -760,7 +773,7 @@
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
      "flag": "must call to claim",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "85k Free Night Award",
@@ -772,7 +785,7 @@
      "how": "Annual FNA up to 85k points, posts up to 8 weeks after anniversary, 12-month expiry. Top-up with up to 25k points allowed.",
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$100 Ritz/St. Regis stay credit",
@@ -784,7 +797,7 @@
      "how": "Per paid 2+ night stay at participating Ritz-Carlton/St. Regis on eligible rates, paid with card. Dining/spa/recreation; no annual cap stated.",
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "3 Club Level upgrades / yr",
@@ -796,7 +809,7 @@
      "how": "3 Club-Level upgrade certs per anniversary year on paid stays (max 7 nights); book via Ritz reservations line, pay with card.",
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Marriott Gold Elite + 15 elite nights",
@@ -808,7 +821,7 @@
      "how": "Gold Elite each year + 15 elite night credits (by Mar 1). Only one consumer Marriott card's ENCs count; Amex Bonvoy Biz can stack a second 15.",
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Priority Pass Select + Sapphire Lounges",
@@ -821,7 +834,7 @@
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
      "flag": "changed: 2-guest cap",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry credit",
@@ -833,7 +846,7 @@
      "how": "$120 statement credit for a Global Entry application fee paid with the card (GE includes TSA PreCheck). \u2705 UPGRADED 8/31/26 \u2014 the 8/24/26 downgrade was WRONG. Footnote 15 is NOT a cadence-free generic Visa block; it states the cadence explicitly: \"Holders of eligible cards are entitled to one (1) $120 statement credit per card every 4 years in connection with the Global Entry program application fee. Please allow 6 to 8 weeks after the Global Entry program application fee is charged to an eligible card for a statement credit to be posted.\" Caveat retained: footnote 17 on the same page still reads \"Benefits referenced on this page are current as of 08/2025\", but that stamp attaches to footnote 17 (Visa T&Cs), not footnote 15. Cadence restored to every 4 years, source upgraded inference \u2192 issuer. \ud83d\udd22 11/23/26: Chase renumbered the footnotes \u2014 Global Entry terms are now footnote 16, Visa T&Cs (with the \"current as of 08/2025\" stamp) footnote 18. Wording unchanged.",
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "DoorDash $10/mo or $10/quarter + DashPass",
@@ -846,7 +859,7 @@
      "src": "https://www.chase.com/digital/resources/terms-of-use/cobrand-doordash",
      "sk": "issuer",
      "flag": "\ud83d\udea8 cadence depends on YOUR first DashPass activation date (tier boundary was 2026-09-01) \u2014 check Manage DashPass; ends 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Concierge + Marriott premium Wi-Fi",
@@ -858,7 +871,7 @@
      "how": "24/7 J.P. Morgan concierge; free premium in-room internet at Bonvoy hotels; Visa Infinite rental privileges; no FX fees.",
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -870,7 +883,7 @@
      "how": "6x Marriott; 3x dining, car rentals, airfare direct; 2x other (Bonvoy points). Precision fix 11/23/26 \u2014 Chase wording: \"3X Points for every $1 spent on dining, car rentals and airline purchases\" (not limited to airfare booked direct).",
      "src": "https://marriott.chase.com/ritz-carlton",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Primary CDW + trip delay",
@@ -882,7 +895,7 @@
      "how": "Primary CDW to $75k; lost luggage $3k; $1M travel accident. \u26a0\ufe0f CORRECTED 8/31/26 \u2014 trip delay is 6 HOURS, not 12: \"If your common carrier travel is delayed more than 6 hours or requires an overnight stay, you are covered for unreimbursed expenses, such as meals and lodging, up to $500 per covered traveler.\" Control: \"6 hours\" = 4 hits on the page, \"12 hours\" = 0. (The CSP genuinely IS 12 hours \u2014 that record line is correct; we had cross-contaminated them.) ADDED same pass \u2014 trip cancellation/interruption, which we omitted entirely: \"you can be reimbursed up to $10,000 per covered traveler and $20,000 per trip for your pre-paid, non-refundable travel expenses.\"",
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Marriott Bonvoy Chase card events",
@@ -895,7 +908,7 @@
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
      "flag": "added 8/31/26 \u2014 parity fix",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Platinum Elite at $75k spend",
@@ -908,7 +921,7 @@
      "src": "https://marriott.chase.com/ritz-carlton/benefits",
      "sk": "issuer",
      "flag": "added 11/17/26: gap in our record",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ],
    "fee_note": "$450 is secondary-sourced. The card is closed to new applicants and no Chase-owned page publishes the fee; there is no acquisition page. Re-checked 8/17/26 -- still unpublished. A 2025 rumour of a hike to $695 was denied by Chase PR.",
@@ -930,7 +943,7 @@
      "how": "Auto-deposited as TravelBank cash within 4 weeks after each anniversary. Use on United/United Express flights.",
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$150 Renowned Hotels credit",
@@ -943,7 +956,7 @@
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
      "flag": "new",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$150 JSX credit",
@@ -956,7 +969,7 @@
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
      "flag": "new",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Instacart credits ($15/mo)",
@@ -970,7 +983,7 @@
      "sk": "issuer",
      "flag": "\ud83d\udea8 NOT YET ENROLLED \u2014 $15/mo expiring \u00b7 enrollment URL now fixed",
      "src2": "https://www.instacart.com/p/chase-united",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Rideshare credits ($100/yr)",
@@ -983,7 +996,7 @@
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
      "flag": "yearly opt-in required \u2014 no month published",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$80 Avis/Budget TravelBank credit",
@@ -996,7 +1009,7 @@
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
      "flag": "new",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "10k-mile award discount (anniversary)",
@@ -1008,7 +1021,7 @@
      "how": "10,000-mile discount on a United award flight every anniversary; second one after $20k calendar spend.",
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "1,000 PQP + status boosts",
@@ -1020,7 +1033,7 @@
      "how": "1,000 PQP posts \"within 6-8 weeks after February 1 of each year\" \u2014 so expect it by late March, not in February; our \"each Feb\" was a compression (\u26a0\ufe0f precision fix 9/8/26; we cannot distinguish an issuer edit from our own earlier compression). Chase: \"Card Bonus PQP will post directly to your United MileagePlus account and will not appear on your credit card statement. The Card Bonus PQP do not count toward the calendar year maximum.\" 1 PQP per $20 spent (max 18k/yr); 2 Economy Plus upgrades at $40k calendar spend.",
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Free 1st + 2nd checked bags",
@@ -1032,7 +1045,7 @@
      "how": "You + 1 companion, both bags free (up to $440/roundtrip) \u2014 MUST buy ticket with Quest and include MileagePlus #. Priority boarding too.",
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck / NEXUS",
@@ -1044,7 +1057,7 @@
      "how": "Up to $120 every 4 years, fee charged to card (you or an AU).",
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -1056,7 +1069,7 @@
      "how": "4x United (up to 6x on fares); 5x Renowned Hotels prepaid; 2x other travel, dining, select streaming; 1x other. Award prices 10%+ lower. PRECISION FIX 8/17/26: Chase's \"10x total miles on eligible United flights\" is 6x from United as a MileagePlus member plus 4x from the card. The 6x is airline-side earning, not a card multiplier -- only the 4x is attributable to this card.",
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Trip protections",
@@ -1068,7 +1081,7 @@
      "how": "Trip cancellation/interruption: \"up to $1,500 per covered traveler and $6,000 per trip for your pre-paid, non-refundable passenger fares\". Trip delay: \"If your common carrier travel is delayed more than 12 hours or requires an overnight stay\u2026 up to $500 per covered traveler.\" Guide to Benefits (BGC11386_v2) agrees and also lists primary auto rental CDW up to $60k, baggage delay $100/day \u00d7 3 days, lost luggage $3k. Filled in 11/23/26 (long-standing text, not a change).",
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
      "sk": "issuer",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://static.chasecdn.com/content/services/structured-document/document.en.pdf/card/benefits-center/product-benefits-guide-pdf/BGC11386_v2.pdf"
     },
     {
@@ -1081,7 +1094,7 @@
      "how": "No foreign transaction fee on purchases made abroad. Issuer-confirmed on the card's own pricing-and-terms disclosure 8/10/26 (previously recorded only on Southwest Priority).",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -1101,7 +1114,7 @@
      "how": "One Category 1\u20134 free night each cardmember anniversary; posts up to 10 weeks after the anniversary and is valid 12 months from issuance (check out before it expires). Standard room; not valid at Miraval, Hyatt Zilara or Hyatt Ziva, or for packages. Resort, destination and facility fees are waived on the award night (excl. Hyatt Residence Club). \u26a0\ufe0f CORRECTED 9/28/26: our old note said \"room taxes covered\" \u2014 Chase says nothing about taxes; the fee waiver is the stated perk.",
      "src": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "2nd Cat 1\u20134 night at $15k spend",
@@ -1113,7 +1126,7 @@
      "how": "Second Cat 1\u20134 night after $15,000 in a CALENDAR year (resets Dec 31, not card anniversary).",
      "src": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Discoverist status + elite nights",
@@ -1125,7 +1138,7 @@
      "how": "Automatic Discoverist + 5 qualifying night credits/yr + 2 more per $5k spent (uncapped).",
      "src": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "DoorDash $10/mo or $10/quarter + DashPass",
@@ -1138,7 +1151,7 @@
      "src": "https://www.chase.com/digital/resources/terms-of-use/cobrand-doordash",
      "sk": "issuer",
      "flag": "\ud83d\udea8 cadence depends on YOUR first DashPass activation date (tier boundary was 2026-09-01) \u2014 check Manage DashPass; ends 12/31/27",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
     },
     {
@@ -1164,7 +1177,7 @@
      "how": "4x Hyatt (up to 9x with member base); 2x restaurants, airfare direct, transit, gyms; 1x other.",
      "src": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Trip + baggage protections",
@@ -1176,7 +1189,7 @@
      "how": "Trip cancel/interrupt $5k/traveler, $10k/trip; baggage delay $100/day \u00d75.",
      "src": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "No foreign transaction fees",
@@ -1188,7 +1201,7 @@
      "how": "No foreign transaction fee on purchases made abroad. Issuer-confirmed on the card's own pricing-and-terms disclosure 8/10/26 (previously recorded only on Southwest Priority).",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Instacart credit $10/mo",
@@ -1222,7 +1235,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
      "sk": "issuer",
      "src2": "https://www.chase.com/personal/credit-cards/hyatt/world-hyatt-business/exclusive-benefits",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "10% points rebate after $50k",
@@ -1235,7 +1248,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
      "sk": "issuer",
      "src2": "https://www.chase.com/personal/credit-cards/hyatt/world-hyatt-business/exclusive-benefits",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Discoverist for you + 5 employees",
@@ -1248,7 +1261,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
      "sk": "issuer",
      "src2": "https://www.chase.com/personal/credit-cards/hyatt/world-hyatt-business/exclusive-benefits",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Hyatt Leverage (~15% off)",
@@ -1261,7 +1274,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
      "sk": "issuer",
      "flag": "src corrected 8/31/26 \u2014 \"hl-chase\" = 0 on the exclusive-benefits page, = 2 on the acquisition page",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "DoorDash $10/mo or $10/quarter + DashPass",
@@ -1274,7 +1287,7 @@
      "src": "https://www.chase.com/digital/resources/terms-of-use/cobrand-doordash",
      "sk": "issuer",
      "flag": "\ud83d\udea8 cadence depends on YOUR first DashPass activation date (tier boundary was 2026-09-01) \u2014 check Manage DashPass; ends 12/31/27",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card"
     },
     {
@@ -1300,7 +1313,7 @@
      "how": "4x Hyatt (up to 9x); 2x your top-3 categories each quarter + gyms; 1x other. Free employee cards.",
      "src": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "No foreign transaction fees",
@@ -1312,7 +1325,7 @@
      "how": "No foreign transaction fee on purchases made abroad. Issuer-confirmed on the card's own pricing-and-terms disclosure 8/10/26 (previously recorded only on Southwest Priority).",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Instacart credit $10/mo",
@@ -1326,6 +1339,19 @@
      "sk": "issuer",
      "src": "https://www.instacart.com/p/chase-cobrands",
      "verified": "2026-11-23"
+    },
+    {
+     "n": "Trip cancellation + business auto rental + purchase protections",
+     "t": "protection",
+     "v": 0,
+     "pp": 0,
+     "cad": "ongoing",
+     "enroll": false,
+     "how": "Trip cancellation/interruption up to $1,500 per covered traveler and $6,000 per trip (pre-paid non-refundable passenger fares); auto rental CDW primary when renting for business purposes, up to $60,000 (MSRP <= $125k); purchase protection 120 days / $10,000 per item; extended warranty +1 yr; travel & emergency assistance. Record gap (long-standing text, not a Chase change) - the Hyatt Biz record had no protections row.",
+     "src": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+     "sk": "issuer",
+     "flag": "added 11/30/26 (record gap)",
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -1346,7 +1372,7 @@
      "src": "https://www.chase.com/personal/credit-cards/ihg/premier",
      "sk": "issuer",
      "flag": "40k through 12/31/26 \u2192 50k from 2027",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "United TravelBank $50/yr ($25 \u00d7 2)",
@@ -1359,7 +1385,7 @@
      "src": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
      "sk": "issuer",
      "flag": "expires fast",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$15k spend tier: Platinum + 5 ENC + 15k pts",
@@ -1372,7 +1398,7 @@
      "src": "https://www.chase.com/personal/credit-cards/ihg/premier",
      "sk": "issuer",
      "flag": "replaced $20k tier (10/13/26)",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Gold Elite (Platinum at $15k, Diamond at $40k)",
@@ -1385,7 +1411,7 @@
      "src": "https://www.chase.com/personal/credit-cards/ihg/premier",
      "sk": "issuer",
      "flag": "\u2b07\ufe0f cardmember page now says Gold (10/13/26)",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "4th reward night free",
@@ -1398,7 +1424,7 @@
      "src": "https://www.chase.com/personal/credit-cards/ihg/premier",
      "sk": "issuer",
      "flag": "IHG overhaul announced 10/1/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck / NEXUS",
@@ -1410,7 +1436,7 @@
      "how": "Up to $120 every 4 years, fee charged to card.",
      "src": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "DoorDash $10/mo or $10/quarter + DashPass",
@@ -1423,7 +1449,7 @@
      "src": "https://www.chase.com/digital/resources/terms-of-use/cobrand-doordash",
      "sk": "issuer",
      "flag": "\ud83d\udea8 cadence depends on YOUR first DashPass activation date (tier boundary was 2026-09-01) \u2014 check Manage DashPass; ends 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -1436,7 +1462,7 @@
      "src": "https://www.chase.com/personal/credit-cards/ihg/premier",
      "sk": "issuer",
      "flag": "IHG overhaul announced 10/1/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Baggage protections",
@@ -1448,7 +1474,7 @@
      "how": "Baggage delay $100/day \u00d73; lost luggage up to $3k. (10/6/26: product page also lists Trip Cancellation/Interruption up to $5k/traveler, $10k/trip, and Purchase Protection 120 days / $500 per item.)",
      "src": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Instacart credit $10/mo",
@@ -1461,7 +1487,7 @@
      "how": "Up to $10 in statement credits each month on Instacart, no stated annual cap \u2014 $120/yr is simply 12 \u00d7 $10, through 12/31/27. Requires an active Instacart+ membership -- the card includes 3 months complimentary Instacart+, then $99/yr. Enroll once at instacart.com/p/chase-cobrands. Issuer-confirmed on the Chase product page 8/10/26. \u26a0\ufe0f ADDED 8/24/26: the co-brand program window has a stated START date \u2014 \"between 5/1/2025 and 12/31/2027\" \u2014 confirmed on both Instacart's page and Chase's product pages. Instacart+ now bundles Peacock and New York Times Cooking ($50 stated annual value). \u2705 THIRD CONSECUTIVE RENDER 8/31/26 \u2014 this card is named verbatim in Instacart's eligibility enumeration plus its own card-grid tile. Program window \"between 5/1/2025 and 12/31/2027\". Stacking confirmed: \"If you have more than one eligible Chase Co-branded Card, you may redeem the benefit on each eligible card.\" Exclusion: \"Excludes restaurant orders powered by Uber Eats.\" Instacart+ now also bundles Peacock and NYT Cooking (\"$50 annual value\") \u2014 but activating the NYT Cooking offer voids the 5-day Instacart+ refund window. \ud83d\udea8 ENROLL ONLY VIA https://www.instacart.com/p/chase-cobrands \u2014 the enrollment anchor on Instacart's OWN page has href \"http://www.instacart.com/chase-co-brands\" (hyphenated) while its display text reads \".../chase-cobrands\"; BOTH return HTTP 404, as do the page's canonical and og:url tags. Only the /p/ form resolves. (Same defect class we saw on the United page last pass \u2014 that one is now FIXED: all 20 URL occurrences on /p/chase-united use the /p/ form and the bare form 301-redirects correctly.) \u26a0\ufe0f CAP PHRASING CORRECTED 9/14/26: no issuer document states a $120 annual cap. \u201c$120\u201d = 0 inside the Instacart clause on every Chase page that has one, and 0 across the whole 464KB instacart.com/p/chase-cobrands page. $120 is our arithmetic, not a cap. The real mechanic is harsher: each month's $10 is use-it-or-lose-it (\u201cthe monthly credit will not roll over into a subsequent month\u201d), so a missed month is gone permanently rather than recoverable against an annual ceiling. \u26a0\ufe0f 9/14/26: Instacart's OWN terms body now cites the non-/p/ URL (instacart.com/chase-cobrands), which returns HTTP 404 (verified: /p/ form = HTTP 200, 464,837 bytes; bare form = 404, \u201cPage not found\u201d). Chase's card pages cite the correct /p/ form. Use ONLY https://www.instacart.com/p/chase-cobrands. \u2705 5TH CONSECUTIVE RENDER 9/21/26 \u2014 instacart.com/p/chase-cobrands HTTP 200, and the contradiction with Chase's own pages is stable across five weeks, not a rendering artifact. Page size moved 464,837 \u2192 469,376 bytes week-over-week, so Instacart IS editing the page \u2014 and is actively preserving a self-404ing canonical tag (<link rel=\"canonical\" href=\"instacart.com/chase-cobrands\">, which 404s). Only the /p/ form resolves. Do not let a future pass \"correct\" our URL to match Instacart's own canonical. \u26a0\ufe0f OUR OWN 9/14 CORRECTION WAS TOO STRONG, softened 9/21/26. We said the \"$120/calendar year\" figure was purely our arithmetic. Half right: \"$120\" is indeed 0 inside the governing clause and 0 across the entire 469KB instacart.com page \u2014 but Chase DOES print it in marketing copy on three pages (\"Receive a monthly $10 Instacart credit, up to $120 annually\" on both IHG Premier pages; \"Up to $120 in Instacart credits annually\" on Southwest Priority). Correct statement: $120/yr is issuer-published as a marketing maximum but appears nowhere in the governing clause, and the operative mechanic is monthly use-it-or-lose-it \u2014 \"the monthly credit will not roll over into a subsequent month\" and \"Any unused portion of a monthly credit will not be available for future use.\" A missed month is gone permanently rather than recoverable against a ceiling, so the practical effect of our correction stands even though the sourcing claim was overstated. Each credit needs one order of $10 or more.",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "No foreign transaction fees",
@@ -1473,7 +1499,7 @@
      "how": "No foreign transaction fee on purchases made abroad. Issuer-confirmed on the card's own pricing-and-terms disclosure 8/10/26 (previously recorded only on Southwest Priority).",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$25/quarter IHG Food & Beverage voucher",
@@ -1486,7 +1512,7 @@
      "src": "https://www.chase.com/personal/credit-cards/ihg/premier",
      "sk": "issuer",
      "flag": "NEW \u00b7 start date unconfirmed \u00b7 expires end of each quarter, single use",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$100 airline credit ($250 airline-direct spend)",
@@ -1499,7 +1525,7 @@
      "src": "https://www.chase.com/personal/credit-cards/ihg/premier",
      "sk": "issuer",
      "flag": "NEW \u00b7 through 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "15 Elite Night Credits/yr + 2 per $5k",
@@ -1512,7 +1538,7 @@
      "src": "https://www.chase.com/personal/credit-cards/ihg/premier",
      "sk": "issuer",
      "flag": "NEW",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ],
    "fee_note": "$99 today. New accounts pay $150 since 10/1/26; Chase: \"Annual Fees will be adjusted in 2027\" for existing cardmembers (date to come in the October notice)."
@@ -1535,7 +1561,7 @@
      "sk": "issuer",
      "src2": "https://www.chase.com/business/credit-cards/ihg/business",
      "flag": "40k through 12/31/26 \u2192 50k from 2027",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "United TravelBank $50/yr ($25 \u00d7 2)",
@@ -1549,7 +1575,7 @@
      "sk": "issuer",
      "flag": "\ud83d\udeab being removed for Business (date TBD)",
      "src2": "https://www.chase.com/business/credit-cards/ihg/business",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$25k spend tier: 5 ENC + 20k pts",
@@ -1562,7 +1588,7 @@
      "src": "https://www.chase.com/business/credit-cards/ihg/business",
      "sk": "issuer",
      "flag": "replaced $20k tier (10/13/26)",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Extra free night at $60k spend",
@@ -1575,7 +1601,7 @@
      "src": "https://www.chase.com/business/credit-cards/ihg/business",
      "sk": "issuer",
      "flag": "IHG overhaul announced 10/1/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Platinum Elite (Diamond at $40k in 2026, $50k from 2027)",
@@ -1588,7 +1614,7 @@
      "src": "https://www.chase.com/business/credit-cards/ihg/business",
      "sk": "issuer",
      "flag": "Diamond $50k from 1/1/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "4th reward night free + points discount",
@@ -1601,7 +1627,7 @@
      "src": "https://www.chase.com/business/credit-cards/ihg/business",
      "sk": "issuer",
      "flag": "IHG overhaul announced 10/1/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck / NEXUS",
@@ -1614,7 +1640,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/IHG/business",
      "sk": "issuer",
      "src2": "https://www.chase.com/business/credit-cards/ihg/business",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "DoorDash $10/mo or $10/quarter + DashPass",
@@ -1627,7 +1653,7 @@
      "src": "https://www.chase.com/digital/resources/terms-of-use/cobrand-doordash",
      "sk": "issuer",
      "flag": "\ud83d\udea8 cadence depends on YOUR first DashPass activation date (tier boundary was 2026-09-01) \u2014 check Manage DashPass; ends 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -1640,7 +1666,7 @@
      "src": "https://www.chase.com/business/credit-cards/ihg/business",
      "sk": "issuer",
      "flag": "IHG overhaul announced 10/1/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Instacart credit $10/mo",
@@ -1653,7 +1679,7 @@
      "how": "Up to $10 in statement credits each month on Instacart, no stated annual cap \u2014 $120/yr is simply 12 \u00d7 $10, through 12/31/27. Requires an active Instacart+ membership -- the card includes 3 months complimentary Instacart+, then $99/yr. Enroll once at instacart.com/p/chase-cobrands. Issuer-confirmed on the Chase product page 8/10/26. \u26a0\ufe0f ADDED 8/24/26: the co-brand program window has a stated START date \u2014 \"between 5/1/2025 and 12/31/2027\" \u2014 confirmed on both Instacart's page and Chase's product pages. Instacart+ now bundles Peacock and New York Times Cooking ($50 stated annual value). \u2705 THIRD CONSECUTIVE RENDER 8/31/26 \u2014 this card is named verbatim in Instacart's eligibility enumeration plus its own card-grid tile. Program window \"between 5/1/2025 and 12/31/2027\". Stacking confirmed: \"If you have more than one eligible Chase Co-branded Card, you may redeem the benefit on each eligible card.\" Exclusion: \"Excludes restaurant orders powered by Uber Eats.\" Instacart+ now also bundles Peacock and NYT Cooking (\"$50 annual value\") \u2014 but activating the NYT Cooking offer voids the 5-day Instacart+ refund window. \ud83d\udea8 ENROLL ONLY VIA https://www.instacart.com/p/chase-cobrands \u2014 the enrollment anchor on Instacart's OWN page has href \"http://www.instacart.com/chase-co-brands\" (hyphenated) while its display text reads \".../chase-cobrands\"; BOTH return HTTP 404, as do the page's canonical and og:url tags. Only the /p/ form resolves. (Same defect class we saw on the United page last pass \u2014 that one is now FIXED: all 20 URL occurrences on /p/chase-united use the /p/ form and the bare form 301-redirects correctly.) \u26a0\ufe0f CAP PHRASING CORRECTED 9/14/26: no issuer document states a $120 annual cap. \u201c$120\u201d = 0 inside the Instacart clause on every Chase page that has one, and 0 across the whole 464KB instacart.com/p/chase-cobrands page. $120 is our arithmetic, not a cap. The real mechanic is harsher: each month's $10 is use-it-or-lose-it (\u201cthe monthly credit will not roll over into a subsequent month\u201d), so a missed month is gone permanently rather than recoverable against an annual ceiling. \u26a0\ufe0f 9/14/26: Instacart's OWN terms body now cites the non-/p/ URL (instacart.com/chase-cobrands), which returns HTTP 404 (verified: /p/ form = HTTP 200, 464,837 bytes; bare form = 404, \u201cPage not found\u201d). Chase's card pages cite the correct /p/ form. Use ONLY https://www.instacart.com/p/chase-cobrands. \u2705 5TH CONSECUTIVE RENDER 9/21/26 \u2014 instacart.com/p/chase-cobrands HTTP 200, and the contradiction with Chase's own pages is stable across five weeks, not a rendering artifact. Page size moved 464,837 \u2192 469,376 bytes week-over-week, so Instacart IS editing the page \u2014 and is actively preserving a self-404ing canonical tag (<link rel=\"canonical\" href=\"instacart.com/chase-cobrands\">, which 404s). Only the /p/ form resolves. Do not let a future pass \"correct\" our URL to match Instacart's own canonical. \u26a0\ufe0f OUR OWN 9/14 CORRECTION WAS TOO STRONG, softened 9/21/26. We said the \"$120/calendar year\" figure was purely our arithmetic. Half right: \"$120\" is indeed 0 inside the governing clause and 0 across the entire 469KB instacart.com page \u2014 but Chase DOES print it in marketing copy on three pages (\"Receive a monthly $10 Instacart credit, up to $120 annually\" on both IHG Premier pages; \"Up to $120 in Instacart credits annually\" on Southwest Priority). Correct statement: $120/yr is issuer-published as a marketing maximum but appears nowhere in the governing clause, and the operative mechanic is monthly use-it-or-lose-it \u2014 \"the monthly credit will not roll over into a subsequent month\" and \"Any unused portion of a monthly credit will not be available for future use.\" A missed month is gone permanently rather than recoverable against a ceiling, so the practical effect of our correction stands even though the sourcing claim was overstated. Each credit needs one order of $10 or more.",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/business-credit-cards/IHG/business",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "No foreign transaction fees",
@@ -1665,7 +1691,7 @@
      "how": "No foreign transaction fee on purchases made abroad. Issuer-confirmed on the card's own pricing-and-terms disclosure 8/10/26 (previously recorded only on Southwest Priority).",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/business-credit-cards/IHG/business",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$25/quarter IHG Food & Beverage voucher",
@@ -1678,7 +1704,7 @@
      "src": "https://www.chase.com/business/credit-cards/ihg/business",
      "sk": "issuer",
      "flag": "NEW \u00b7 start date unconfirmed \u00b7 expires end of each quarter, single use",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$100 airline credit ($250 airline-direct spend)",
@@ -1691,7 +1717,7 @@
      "src": "https://www.chase.com/business/credit-cards/ihg/business",
      "sk": "issuer",
      "flag": "NEW \u00b7 through 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "15 Elite Night Credits/yr + 2 per $5k",
@@ -1704,7 +1730,20 @@
      "src": "https://www.chase.com/business/credit-cards/ihg/business",
      "sk": "issuer",
      "flag": "NEW",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
+    },
+    {
+     "n": "Travel & purchase protections",
+     "t": "protection",
+     "v": 0,
+     "pp": 0,
+     "cad": "ongoing",
+     "enroll": false,
+     "how": "Trip Cancellation/Interruption up to $1,500 per covered traveler / $6,000 per trip; Auto Rental Coverage primary for business rentals up to $60,000 (MSRP <= $125,000); Purchase Protection 120 days up to $10,000 per item; Extended Warranty +1 year. Record gap (not a Chase change) - previously unrecorded for this card.",
+     "src": "https://www.chase.com/business/credit-cards/ihg/business",
+     "sk": "issuer",
+     "flag": "added 11/30/26 (record gap)",
+     "verified": "2026-11-30"
     }
    ],
    "fee_note": "$99 today. New accounts pay $200 since 10/1/26; Chase: \"Annual Fees will be adjusted in 2027\" for existing cardmembers (date to come in the October notice)."
@@ -1725,7 +1764,7 @@
      "how": "Automatic each anniversary. (Note: AF rose $149\u2192$229 with the 2026 refresh.)",
      "src": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Seat + boarding benefits (2026 refresh)",
@@ -1738,7 +1777,7 @@
      "src": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
      "sk": "issuer",
      "flag": "replaced $75 credit + boardings",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "25% back on inflight purchases",
@@ -1750,7 +1789,7 @@
      "how": "25% statement credit on inflight buys (drinks \u2014 WiFi is now free for Rapid Rewards members). (10/6/26: Chase's terms still say the 25% covers \"drinks and WiFi\"; our \"WiFi is now free\" wording is not issuer-sourced.)",
      "src": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "10,000 Companion Pass qualifying points",
@@ -1762,7 +1801,7 @@
      "how": "10k Companion Pass qualifying points each Jan (one boost per member/yr across all Southwest cards). \ud83d\udea8 ENDING \u2014 Southwest: \"Companion Pass qualifying points are being retired December 31, 2026.\" From 2027, \"new Cardmember welcome bonuses, referral bonuses, anniversary points, and bonus points from spend\" no longer earn qualifying credit. Tier credit from spend: 2,500 TQP per $5k through 12/31/26; from 1/1/27, 1 TQP per $1 spent, uncapped (\"Beginning January 1, 2027, all Rapid Rewards Credit Cards, including Plus cards and Business cards\" earn \"One TQP for every eligible $1 spent\"). A-List \u2192 Silver from 1/1/27. A-List Preferred: \"have less than 140,000 TQPs or less than 100 qualifying one-way flights will automatically transition to Gold status\"; those who \"earn 140,000 Tier Qualifying Points or complete 100 qualifying one-way flights by December 31, 2026, will receive Platinum status on January 1, 2027\". Note: southwest.com/cardmember-benefits still advertises the annual 10k CP-points boost; the more specific 2027 page governs.",
      "src": "https://www.southwest.com/rapid-rewards/2027/",
      "sk": "issuer",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "flag": "ENDS: CPQPs retired 12/31/26 \u2014 no Jan-2027 boost",
      "src2": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
      "ends": "2026-12-31"
@@ -1778,7 +1817,7 @@
      "src": "https://www.chase.com/digital/resources/terms-of-use/cobrand-doordash",
      "sk": "issuer",
      "flag": "\ud83d\udea8 cadence depends on YOUR first DashPass activation date (tier boundary was 2026-09-01) \u2014 check Manage DashPass; ends 12/31/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -1790,7 +1829,7 @@
      "how": "4x Southwest; 2x gas + restaurants; 1x other. No FX fees.",
      "src": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Baggage protections",
@@ -1802,7 +1841,7 @@
      "how": "Lost luggage $3k; baggage delay $100/day \u00d73.",
      "src": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Instacart credit $10/mo",
@@ -1815,7 +1854,7 @@
      "how": "Up to $10 in statement credits each month on Instacart, no stated annual cap \u2014 $120/yr is simply 12 \u00d7 $10, through 12/31/27. Requires an active Instacart+ membership -- the card includes 3 months complimentary Instacart+, then $99/yr. Enroll once at instacart.com/p/chase-cobrands. Issuer-confirmed on the Chase product page 8/10/26. \u26a0\ufe0f ADDED 8/24/26: the co-brand program window has a stated START date \u2014 \"between 5/1/2025 and 12/31/2027\" \u2014 confirmed on both Instacart's page and Chase's product pages. Instacart+ now bundles Peacock and New York Times Cooking ($50 stated annual value). \u2705 THIRD CONSECUTIVE RENDER 8/31/26 \u2014 this card is named verbatim in Instacart's eligibility enumeration plus its own card-grid tile. Program window \"between 5/1/2025 and 12/31/2027\". Stacking confirmed: \"If you have more than one eligible Chase Co-branded Card, you may redeem the benefit on each eligible card.\" Exclusion: \"Excludes restaurant orders powered by Uber Eats.\" Instacart+ now also bundles Peacock and NYT Cooking (\"$50 annual value\") \u2014 but activating the NYT Cooking offer voids the 5-day Instacart+ refund window. \ud83d\udea8 ENROLL ONLY VIA https://www.instacart.com/p/chase-cobrands \u2014 the enrollment anchor on Instacart's OWN page has href \"http://www.instacart.com/chase-co-brands\" (hyphenated) while its display text reads \".../chase-cobrands\"; BOTH return HTTP 404, as do the page's canonical and og:url tags. Only the /p/ form resolves. (Same defect class we saw on the United page last pass \u2014 that one is now FIXED: all 20 URL occurrences on /p/chase-united use the /p/ form and the bare form 301-redirects correctly.) \u26a0\ufe0f CAP PHRASING CORRECTED 9/14/26: no issuer document states a $120 annual cap. \u201c$120\u201d = 0 inside the Instacart clause on every Chase page that has one, and 0 across the whole 464KB instacart.com/p/chase-cobrands page. $120 is our arithmetic, not a cap. The real mechanic is harsher: each month's $10 is use-it-or-lose-it (\u201cthe monthly credit will not roll over into a subsequent month\u201d), so a missed month is gone permanently rather than recoverable against an annual ceiling. \u26a0\ufe0f 9/14/26: Instacart's OWN terms body now cites the non-/p/ URL (instacart.com/chase-cobrands), which returns HTTP 404 (verified: /p/ form = HTTP 200, 464,837 bytes; bare form = 404, \u201cPage not found\u201d). Chase's card pages cite the correct /p/ form. Use ONLY https://www.instacart.com/p/chase-cobrands. \u2705 5TH CONSECUTIVE RENDER 9/21/26 \u2014 instacart.com/p/chase-cobrands HTTP 200, and the contradiction with Chase's own pages is stable across five weeks, not a rendering artifact. Page size moved 464,837 \u2192 469,376 bytes week-over-week, so Instacart IS editing the page \u2014 and is actively preserving a self-404ing canonical tag (<link rel=\"canonical\" href=\"instacart.com/chase-cobrands\">, which 404s). Only the /p/ form resolves. Do not let a future pass \"correct\" our URL to match Instacart's own canonical. \u26a0\ufe0f OUR OWN 9/14 CORRECTION WAS TOO STRONG, softened 9/21/26. We said the \"$120/calendar year\" figure was purely our arithmetic. Half right: \"$120\" is indeed 0 inside the governing clause and 0 across the entire 469KB instacart.com page \u2014 but Chase DOES print it in marketing copy on three pages (\"Receive a monthly $10 Instacart credit, up to $120 annually\" on both IHG Premier pages; \"Up to $120 in Instacart credits annually\" on Southwest Priority). Correct statement: $120/yr is issuer-published as a marketing maximum but appears nowhere in the governing clause, and the operative mechanic is monthly use-it-or-lose-it \u2014 \"the monthly credit will not roll over into a subsequent month\" and \"Any unused portion of a monthly credit will not be available for future use.\" A missed month is gone permanently rather than recoverable against a ceiling, so the practical effect of our correction stands even though the sourcing claim was overstated. Each credit needs one order of $10 or more.",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "5X Rapid Rewards on Lyft",
@@ -1827,7 +1866,7 @@
      "how": "5X points on qualifying Lyft products bought in the Lyft app through 12/31/2027 -- 4 additional points on top of the base 1x. Covers rideshare, bike/scooter rides, and subscription/membership products including Lyft Cash. Southwest also publishes a 5X Lyft offer for Performance Business (see that card).",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "10,000-TQP boost at 130k TQP (2027 only)",
@@ -1840,7 +1879,7 @@
      "src": "https://www.southwest.com/rapid-rewards/2027/",
      "sk": "issuer",
      "flag": "NEW \u00b7 2027 only \u00b7 one per member",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -1860,7 +1899,7 @@
      "how": "Automatic each anniversary. (AF rose $199\u2192$299 with the 2026 refresh.)",
      "src": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Seat + boarding benefits (2026 refresh)",
@@ -1873,7 +1912,7 @@
      "src": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
      "sk": "issuer",
      "flag": "365 WiFi credits removed",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck / NEXUS",
@@ -1885,7 +1924,7 @@
      "how": "Up to $120 every 4 years, fee charged to card.",
      "src": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "10,000 Companion Pass qualifying points",
@@ -1897,7 +1936,7 @@
      "how": "10k Companion Pass qualifying points each Jan (one boost per member/yr across all Southwest cards). \ud83d\udea8 ENDING \u2014 Southwest: \"Companion Pass qualifying points are being retired December 31, 2026.\" From 2027, \"new Cardmember welcome bonuses, referral bonuses, anniversary points, and bonus points from spend\" no longer earn qualifying credit. Tier credit from spend: 2,500 TQP per $5k through 12/31/26; from 1/1/27, 1 TQP per $1 spent, uncapped (\"Beginning January 1, 2027, all Rapid Rewards Credit Cards, including Plus cards and Business cards\" earn \"One TQP for every eligible $1 spent\"). A-List \u2192 Silver and A-List Preferred \u2192 Gold from 1/1/27.",
      "src": "https://www.southwest.com/rapid-rewards/2027/",
      "sk": "issuer",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "flag": "ENDS: CPQPs retired 12/31/26 \u2014 no Jan-2027 boost",
      "src2": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
      "ends": "2026-12-31"
@@ -1913,7 +1952,7 @@
      "src": "https://www.chase.com/digital/resources/terms-of-use/cobrand-doordash",
      "sk": "issuer (southwest.com)",
      "flag": "southwest.com lists DashPass for this card; Chase page silent \u2014 confirm activation in-app",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -1925,7 +1964,7 @@
      "how": "4x Southwest (flight, inflight, gift cards, Vacations/Getaways); 2x gas stations, dining, hotels booked direct; 2x local transit and commuting; 1x other. Free employee cards. \u26a0\ufe0f CORRECTED 9/21/26 \u2014 THREE TIERS CARRY AN EXPIRED LIMITER AND TWO OF THEM WERE MISSING FROM OUR RECORD ENTIRELY. Chase still publishes, on a page rebuilt 2026-09-21: \"Until December 31, 2025, you'll earn 4 points for each $1 spent on Southwest Cruises purchases.\" / \"3 points: Until December 31, 2025, you'll earn 3 points for each $1 spent on purchases at participating Rapid Rewards hotel and rental car partners.\" / \"2 points: Until December 31, 2025, you'll earn 2 points for each $1 spent on purchases in the following rewards categories: social media and search engine advertising; internet, cable, and phone services.\" Orchestrator-verified: \"Until December 31, 2025\" = 3 (visible text), \"Southwest Cruises\" = 1. Control: the sibling sw-priority page carries ZERO such limiters (\"Until December 31, 2025\" = 0) and simply lists Southwest Cruises as excluded. As published all three tiers EXPIRED 2025-12-31 and no longer earn \u2014 we never carried the 3x partner tier or the 2x advertising/telecom tier at all, so this is a record gap, not an issuer change. Chase leaving expired dates live is a content-maintenance defect, not a benefit.",
      "src": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
      "sk": "issuer",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "flag": "Chase page cleaned (11/10/26): expired 'Until December 31, 2025' tiers no longer printed"
     },
     {
@@ -1938,7 +1977,7 @@
      "how": "No foreign transaction fee on purchases made abroad. Issuer-confirmed on the card's own pricing-and-terms disclosure 8/10/26 (previously recorded only on Southwest Priority).",
      "sk": "issuer",
      "src": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Instacart credit $10/mo",
@@ -1951,7 +1990,7 @@
      "how": "Up to $10 in statement credits each month on Instacart, no stated annual cap \u2014 $120/yr is simply 12 \u00d7 $10; co-brand program window 5/1/2025\u201312/31/2027. Requires an active Instacart+ membership (3 months complimentary with the card, then $99/yr). One-time enrollment at instacart.com/p/chase-cobrands. \u26a0\ufe0f SOURCE CONFLICT, RE-TESTED 8/24/26 AND THE FINDING HOLDS. Instacart's Chase co-brand enrollment page rendered for a SECOND consecutive week and now names this card as eligible in THREE independent places: the eligible-card grid, the FAQ enumeration, and a new hero line reading \"Enroll with your consumer and business credit cards for Marriott Bonvoy, Hyatt, Southwest, and IHG.\" Chase's own product page for this card still markets zero Instacart (raw-HTML occurrence count: 4, all four being global hamburger-nav chrome pointing at the unrelated Instacart Mastercard). No Chase document anywhere EXCLUDES this card \u2014 unlike DoorDash, which publishes an explicit exclusion list. The enrollment page is the operative document: Chase's marketing describes the card, Instacart's page gates whether enrollment succeeds. Enrolling is free and reversible; leaving it unrecorded forfeits $10/month. VERIFY AT ENROLLMENT and tell me if it is rejected. Stacking is explicit: \"If you have more than one eligible Chase Co-branded Card, you may redeem the benefit on each eligible card.\" Each credit needs one order of $10 or more; restaurant orders powered by Uber Eats are excluded. Instacart+ itself now bundles Peacock and New York Times Cooking (Instacart states a $50 annual value for NYT Cooking) \u2014 note that activating the NYT Cooking offer voids the 5-day Instacart+ refund window. \u2705 THIRD CONSECUTIVE RENDER 8/31/26 \u2014 this card is named verbatim in Instacart's eligibility enumeration plus its own card-grid tile. Program window \"between 5/1/2025 and 12/31/2027\". Stacking confirmed: \"If you have more than one eligible Chase Co-branded Card, you may redeem the benefit on each eligible card.\" Exclusion: \"Excludes restaurant orders powered by Uber Eats.\" Instacart+ now also bundles Peacock and NYT Cooking (\"$50 annual value\") \u2014 but activating the NYT Cooking offer voids the 5-day Instacart+ refund window. \ud83d\udea8 ENROLL ONLY VIA https://www.instacart.com/p/chase-cobrands \u2014 the enrollment anchor on Instacart's OWN page has href \"http://www.instacart.com/chase-co-brands\" (hyphenated) while its display text reads \".../chase-cobrands\"; BOTH return HTTP 404, as do the page's canonical and og:url tags. Only the /p/ form resolves. (Same defect class we saw on the United page last pass \u2014 that one is now FIXED: all 20 URL occurrences on /p/chase-united use the /p/ form and the bare form 301-redirects correctly.) Chase's own page for this card still shows ZERO Instacart content \u2014 4 raw hits, all four global hamburger-nav chrome pointing at the unrelated Instacart Mastercard (controls: \"annual fee\"=10/10/8, Hyatt=195/224, DoorDash=31/31/6). Addition still rests on Instacart's enumeration, which no Chase document contradicts. \u26a0\ufe0f CAP PHRASING CORRECTED 9/14/26: no issuer document states a $120 annual cap. \u201c$120\u201d = 0 inside the Instacart clause on every Chase page that has one, and 0 across the whole 464KB instacart.com/p/chase-cobrands page. $120 is our arithmetic, not a cap. The real mechanic is harsher: each month's $10 is use-it-or-lose-it (\u201cthe monthly credit will not roll over into a subsequent month\u201d), so a missed month is gone permanently rather than recoverable against an annual ceiling. \u26a0\ufe0f 9/14/26: Instacart's OWN terms body now cites the non-/p/ URL (instacart.com/chase-cobrands), which returns HTTP 404 (verified: /p/ form = HTTP 200, 464,837 bytes; bare form = 404, \u201cPage not found\u201d). Chase's card pages cite the correct /p/ form. Use ONLY https://www.instacart.com/p/chase-cobrands. \ud83d\udd01 CONTRADICTION RE-TESTED 9/14/26 WITH A STRICTER CONTROL \u2014 4th consecutive week, stable. Chase's page for this card has Instacart = 0 BODY occurrences (the 2 raw hits are identical hamburger-nav markup), while the same disclosure block on the IHG Premier / IHG Premier Business / Southwest Priority pages carries both Instacart headings. Meanwhile instacart.com/p/chase-cobrands names this card explicitly in its eligibility enumeration and in a brand card-grid tile. Not a rendering artifact; the two issuers genuinely disagree. Instacart also confirms stacking: \u201cIf you have more than one eligible Chase Co-branded Card, you may redeem the benefit on each eligible card.\u201d \u2705 5TH CONSECUTIVE RENDER 9/21/26 \u2014 instacart.com/p/chase-cobrands HTTP 200, and the contradiction with Chase's own pages is stable across five weeks, not a rendering artifact. Page size moved 464,837 \u2192 469,376 bytes week-over-week, so Instacart IS editing the page \u2014 and is actively preserving a self-404ing canonical tag (<link rel=\"canonical\" href=\"instacart.com/chase-cobrands\">, which 404s). Only the /p/ form resolves. Do not let a future pass \"correct\" our URL to match Instacart's own canonical. \u26a0\ufe0f OUR OWN 9/14 CORRECTION WAS TOO STRONG, softened 9/21/26. We said the \"$120/calendar year\" figure was purely our arithmetic. Half right: \"$120\" is indeed 0 inside the governing clause and 0 across the entire 469KB instacart.com page \u2014 but Chase DOES print it in marketing copy on three pages (\"Receive a monthly $10 Instacart credit, up to $120 annually\" on both IHG Premier pages; \"Up to $120 in Instacart credits annually\" on Southwest Priority). Correct statement: $120/yr is issuer-published as a marketing maximum but appears nowhere in the governing clause, and the operative mechanic is monthly use-it-or-lose-it \u2014 \"the monthly credit will not roll over into a subsequent month\" and \"Any unused portion of a monthly credit will not be available for future use.\" A missed month is gone permanently rather than recoverable against a ceiling, so the practical effect of our correction stands even though the sourcing claim was overstated. Each credit needs one order of $10 or more.",
      "sk": "issuer",
      "src": "https://www.instacart.com/p/chase-cobrands",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://www.southwest.com/customer-enhancements/cardmember-benefits/"
     },
     {
@@ -1965,7 +2004,7 @@
      "src": "https://www.southwest.com/rapid-rewards/2027/",
      "sk": "issuer",
      "flag": "NEW \u00b7 2027 only \u00b7 one per member",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "5X Rapid Rewards on Lyft",
@@ -1978,7 +2017,7 @@
      "src": "https://www.southwest.com/customer-enhancements/cardmember-benefits/",
      "sk": "issuer",
      "flag": "ends 12/31/27 \u00b7 southwest.com only",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "25% back on inflight purchases",
@@ -1992,7 +2031,7 @@
      "src2": "https://www.southwest.com/customer-enhancements/cardmember-benefits/",
      "sk": "issuer",
      "flag": "added 11/17/26: parity with Priority",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -2014,7 +2053,7 @@
      "sk": "issuer",
      "flag": "Airbnb Luxe eligible (10/22/26) \u00b7 FHR 2-night min from 1/1/27",
      "src2": "https://www.americanexpress.com/en-us/travel/benefits/lodging-credit/",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Dell credit \u2014 $150 + $1,000",
@@ -2027,8 +2066,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "changed 7/1/25",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Indeed credit $90/quarter",
@@ -2040,8 +2079,8 @@
      "how": "Enroll; up to $90/quarter ($360/yr) directly with Indeed. Issuer-confirmed 8/3/26 -- now printed on Amex's Business Platinum product page (\"Up to $360 Indeed Credit\"); survived the late-2025 refresh.",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "ChatGPT Business credit $300",
@@ -2054,8 +2093,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "new ~5/26",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Adobe credit $250",
@@ -2068,8 +2107,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "new in refresh",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Hilton credit $50/quarter",
@@ -2082,8 +2121,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "new in refresh",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Wireless credit $10/mo",
@@ -2095,8 +2134,8 @@
      "how": "Enroll; $10/mo on wireless service paid directly to a US provider. Use-it-or-lose-it. \ud83c\udd95 DATED CHANGE found 10/27/26 (governing terms): \"Effective February 17, 2027, eligible purchases for monthly wireless telephone service charges\u2026 will be limited to purchases made directly with Verizon, AT&T, T-Mobile, Frontier, Comcast, Charter, Spectrum Mobile, UScellular, Optimum, Ultra Mobile, and Mint Mobile.\" Product page: \"Effective February 17, 2027, select merchants only.\" Same carrier list as the Business Gold 4x narrowing; not previously recorded on this card.",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23",
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30",
      "flag": "select carriers only from 2/17/27"
     },
     {
@@ -2109,8 +2148,8 @@
      "how": "Select ONE qualifying airline at americanexpress.com/airlinechoice. \u26a0\ufe0f CORRECTED 9/28/26: the first selection can be made any time, it persists year to year, and you may change it once each January \u2014 it is not a \"select each January\" chore. It must be the SAME airline as your 35% Airline Bonus (Pay with Points). Fees charged before you select do not qualify. Up to $200 per calendar year on incidentals (bags, seats, lounge passes, in-flight) \u2014 not tickets, upgrades, miles, gift cards or award tickets.",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "CLEAR+ credit $219",
@@ -2123,8 +2162,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "raised to $219 (7/1/26)",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck",
@@ -2136,8 +2175,8 @@
      "how": "$120 GE or up to $85 TSA PreCheck every 4 years, fee charged to card.",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Lounge Collection",
@@ -2150,8 +2189,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "Lufthansa ended 10/1/26",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Marriott Gold + Hilton Gold + LHW Sterling",
@@ -2164,8 +2203,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": null,
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "35% Pay-with-Points airline bonus",
@@ -2178,8 +2217,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "changed 9/18/25",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "$250k spend unlocks",
@@ -2192,8 +2231,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "new in refresh",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -2206,8 +2245,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "Airbnb 5x (10/22/26) \u00b7 2x shipping narrows 2/17/27",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Trip protections",
@@ -2219,8 +2258,8 @@
      "how": "Trip delay >6hrs: $500/trip (2 claims/12mo). Trip cancel/interrupt: $10k/trip, $20k/12mo. Round trip paid on card.",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Cell phone protection",
@@ -2232,8 +2271,8 @@
      "how": "Pay the monthly wireless bill with the card: up to $800 per claim, $50 deductible, max 2 claims per 12 months. Issuer-confirmed on Amex's rendered Business Platinum page 8/10/26.",
      "sk": "issuer",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "The Hotel Collection $100 credit",
@@ -2245,8 +2284,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "added 8/24/26 \u2014 per stay, not annual",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Platinum Nights + Global Dining Access by Resy",
@@ -2259,8 +2298,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
      "sk": "issuer",
      "flag": "added 8/31/26 \u2014 Amex labels it NEW",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Amex Venue Collection 10% back",
@@ -2273,7 +2312,7 @@
      "sk": "issuer",
      "src": "https://www.americanexpress.com/en-us/benefits/membership/experiences/venues/concessions-enrollment/",
      "pp": 0,
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$250 Airbnb Experiences credit",
@@ -2287,7 +2326,7 @@
      "src2": "https://www.americanexpress.com/en-us/travel/airbnb/",
      "sk": "issuer",
      "flag": "new 10/22/26 \u2014 unlocks after an Airbnb Luxe booking",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "ZO Membership (Tishman Speyer) + $500 event / Dining Club credit",
@@ -2298,10 +2337,10 @@
      "enroll": false,
      "how": "\ud83c\udd95 FOUND 10/27/26, product page labels it \"NEW\": \"Enjoy a complimentary American Express\u00ae ZO Membership from Tishman Speyer\u2026 Access to ZO locations in select U.S. cities with 4 guest passes per week; 4 complimentary day passes per month at U.S. Studio locations; Up to $500 in statement credits per calendar year toward event space bookings and/or a Dining Club membership using the Card.\" Terms: \"Benefit enrollment is not required, however, access requirements apply\" (show the card and a ZO App reservation); U.S. locations only. Add date not pinnable (no newsroom item found).",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/business-platinum-charge-card/45094-9-0?key=tncBody&rwdFlag=rwd",
      "sk": "issuer",
      "flag": "NEW (Amex label) \u2014 found 10/27/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Resy Rewards +4x (NYC)",
@@ -2313,7 +2352,7 @@
      "src": "https://www.americanexpress.com/en-us/newsroom/products-services/resy-rewards-earn-membership-rewards-points/",
      "sk": "issuer",
      "flag": "NEW 11/17/26 \u00b7 NYC only",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -2334,8 +2373,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
      "sk": "issuer",
      "flag": "FedEx \u2192 UPS.com (UPDATED)",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Walmart+ credit $12.95/mo",
@@ -2347,8 +2386,8 @@
      "how": "Pay one monthly Walmart+ membership with the card; up to $12.95+tax back monthly (Plus Ups excluded).",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "ChatGPT Business credit $300",
@@ -2361,8 +2400,8 @@
      "src": "https://global.americanexpress.com/card-benefits/detail/chatgpt-business-credit/business-gold",
      "sk": "issuer",
      "flag": "new 5/12/26",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Squarespace credit $150",
@@ -2375,8 +2414,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
      "sk": "issuer",
      "flag": "new 10/23/25",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -2388,9 +2427,9 @@
      "how": "4x on your top 2 of 6 categories each cycle (US ads, US electronics/cloud, US restaurants, US gas, transit, US wireless) up to $150k/yr; 3x Amex Travel flights + prepaid hotels; 1x other. \u26a0\ufe0f \"Effective February 17, 2027\": 4x advertising only directly with Meta, Google, Amazon, Microsoft, GoDaddy and Yelp; 4x wireless only at 11 named carriers (Verizon, AT&T, T-Mobile, Frontier, Comcast, Charter, Spectrum Mobile, UScellular, Optimum, Ultra Mobile, Mint Mobile).",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
      "flag": "4x narrows 2/17/27",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "The Hotel Collection $100 credit",
@@ -2402,8 +2441,8 @@
      "how": "$100 credit toward eligible on-property charges when you book two nights or more through AmexTravel.com. Per booking with no stated annual cap, so deliberately excluded from the fixed-credit total.",
      "sk": "issuer",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Cell phone protection",
@@ -2415,8 +2454,8 @@
      "how": "Up to $800 per claim, $50 deductible, maximum 2 approved claims per 12 months. Requires paying the monthly wireless bill with the card.",
      "sk": "issuer",
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Amex Venue Collection 10% back",
@@ -2429,7 +2468,7 @@
      "sk": "issuer",
      "src": "https://www.americanexpress.com/en-us/benefits/membership/experiences/venues/concessions-enrollment/",
      "pp": 0,
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Resy Rewards +4x (NYC)",
@@ -2441,7 +2480,7 @@
      "src": "https://www.americanexpress.com/en-us/newsroom/products-services/resy-rewards-earn-membership-rewards-points/",
      "sk": "issuer",
      "flag": "NEW 11/17/26 \u00b7 NYC only",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -2462,7 +2501,7 @@
      "src": "https://www.delta.com/resbizbenefitterms",
      "sk": "issuer",
      "flag": "\u2705 resolved 8/31/26 \u2014 calendar year, book with margin",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Resy credit $20/mo",
@@ -2475,7 +2514,7 @@
      "src": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-business-cards",
      "sk": "issuer",
      "flag": "\u2795 Tock added 9/15/26 \u00b7 eligibility narrowed 8/1/26",
-     "verified": "2026-11-23",
+     "verified": "2026-11-30",
      "src2": "https://www.delta.com/resbizbenefitterms"
     },
     {
@@ -2488,7 +2527,7 @@
      "how": "Enroll; up to $10/mo on US rideshare with select providers.",
      "src": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-business-cards",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Companion Certificate",
@@ -2501,7 +2540,7 @@
      "src": "https://www.delta.com/resbizbenefitterms",
      "sk": "issuer",
      "flag": "\u2705 Premium Select eligible \u2014 Delta One excluded; taxes capped $80 domestic / $250 international",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Delta Sky Club \u2014 15 visits/yr",
@@ -2513,7 +2552,7 @@
      "how": "15 visits per Medallion year flying Delta; unlimited after $75k calendar spend; 4 guest passes/yr; Centurion access when flying Delta on ticket bought with card. \u26a0\ufe0f SOURCING CORRECTED 8/24/26: \"Sidecar\" appears ZERO times on delta.com \u2014 it is on americanexpress.com: \"complimentary access to The Centurion Lounge including Sidecar by The Centurion Lounge and Escape Lounges.\" Entry windows differ: \"Card Members must arrive within 90 minutes of their departing flight to access Sidecar by The Centurion Lounge and within 3 hours of their departing flight to access The Centurion Lounge.\"",
      "src": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-business-cards",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "MQD Headstart + Boost",
@@ -2526,7 +2565,7 @@
      "src": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-business-cards",
      "sk": "issuer",
      "src2": "https://www.delta.com/resbizbenefitterms",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck",
@@ -2538,7 +2577,7 @@
      "how": "$120 GE or up to $85 TSA PreCheck every 4 years. (No CLEAR credit on Delta cards; the '$200 airline fee credit' in the old tracker never existed.)",
      "src": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-business-cards",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Delta flight perks",
@@ -2552,7 +2591,7 @@
      "sk": "issuer",
      "flag": "corrected 8/10/26",
      "src2": "https://www.delta.com/resbizbenefitterms",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -2564,7 +2603,7 @@
      "how": "3x Delta; 1.5x transit, US shipping, US office supplies (+all purchases after $150k/yr); 1x other. No FX fees.",
      "src": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-business-cards",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Dining Access by Resy",
@@ -2576,7 +2615,7 @@
      "how": "Access to reservations at Resy's Global Dining Access restaurants. Among the three Delta business cards this is Reserve-only.",
      "sk": "issuer",
      "src": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-business-cards",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "4 Sky Club guest passes",
@@ -2588,7 +2627,7 @@
      "how": "Four one-time guest passes each Medallion Year (Amex), usable \"when traveling together on a Delta flight\" (delta.com), on top of the 15 Sky Club visits.",
      "sk": "issuer",
      "src": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-business-cards",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Cell phone protection",
@@ -2599,7 +2638,7 @@
      "src": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
      "sk": "issuer",
      "flag": "added 8/24/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Amex Venue Collection 10% back",
@@ -2612,7 +2651,7 @@
      "sk": "issuer",
      "src": "https://www.americanexpress.com/en-us/benefits/membership/experiences/venues/concessions-enrollment/",
      "pp": 0,
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -2633,7 +2672,7 @@
      "src": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
      "sk": "issuer",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Flight credit $50/quarter",
@@ -2646,7 +2685,7 @@
      "src": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
      "sk": "issuer",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "CLEAR+ credit $219",
@@ -2660,7 +2699,7 @@
      "sk": "issuer",
      "flag": "sourcing upgraded 8/10/26",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Annual Free Night Reward",
@@ -2673,7 +2712,7 @@
      "src": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
      "sk": "issuer",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Hilton Diamond status",
@@ -2686,7 +2725,7 @@
      "src": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
      "sk": "issuer",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "$100 Waldorf/Conrad property credit",
@@ -2700,7 +2739,7 @@
      "sk": "issuer",
      "flag": "\ud83d\udea8 must quote ZZAAP1 when booking by phone",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "National Emerald Club Executive",
@@ -2713,7 +2752,7 @@
      "src": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
      "sk": "issuer",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -2726,7 +2765,7 @@
      "src": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
      "sk": "issuer",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Cell phone protection",
@@ -2740,7 +2779,7 @@
      "sk": "issuer",
      "flag": "newly tracked",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Amex Venue Collection 10% back",
@@ -2753,7 +2792,7 @@
      "sk": "issuer",
      "src": "https://www.americanexpress.com/en-us/benefits/membership/experiences/venues/concessions-enrollment/",
      "src2": "https://www.americanexpress.com/en-us/benefits/membership/experiences/venues/concessions-enrollment/",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Return Protection",
@@ -2766,7 +2805,7 @@
      "sk": "issuer",
      "src": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Dining Access by Resy",
@@ -2779,7 +2818,7 @@
      "sk": "issuer",
      "src": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
      "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/hilton-honors-aspire-credit-card/36182-9-0",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -2800,8 +2839,8 @@
      "src": "https://www.marriott.com/credit-cards/marriott-bonvoy-business-american-express-card.mi",
      "sk": "issuer",
      "flag": "sourcing upgraded 8/10/26",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Marriott Gold Elite + 15 elite nights",
@@ -2813,8 +2852,8 @@
      "how": "Gold Elite + 15 elite night credits per calendar year (stacks with the Ritz card's 15 since one is business, one consumer). \u2795 8/31/26 \u2014 two mechanics newly issuer-confirmed: the 15 Elite Night Credits deposit \"on or before March 1 of each subsequent calendar year\", and the business/consumer stacking we had been ASSUMING is now stated outright: \"you will receive an Annual ENC benefit for each, for a total of two Annual ENC benefits per Marriott Bonvoy Member Account per year.\" Upgrades that line from inference to issuer.",
      "src": "https://www.marriott.com/credit-cards/marriott-bonvoy-business-american-express-card.mi",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "7% room-rate discount",
@@ -2826,8 +2865,8 @@
      "how": "Amex Business Card Rate. \u26a0\ufe0f CORRECTED 8/31/26 \u2014 the 7% is a TOTAL, not an increment, so our line overstated the benefit. Amex: \"As a Marriott Bonvoy member (even without the Card), you have access to Member Rates, which offers a discount of 2%-5% off the Standard Flexible Room Rate. In addition, as a Card Member, you can select the Amex Business Card Rate to get an additional discount which will add up to a total of 7% off the Standard Flexible Room Rate.\" Real delta over a plain member rate is 2\u20135 points, not 7. No statement credits exist on this card.",
      "src": "https://www.marriott.com/credit-cards/marriott-bonvoy-business-american-express-card.mi",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates",
@@ -2839,8 +2878,8 @@
      "how": "6x Marriott (up to 18.5x total); 4x restaurants, US gas, US wireless, US shipping; 2x other. No FX fees.",
      "src": "https://www.marriott.com/credit-cards/marriott-bonvoy-business-american-express-card.mi",
      "sk": "issuer",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Air+Car Transfer Program",
@@ -2851,8 +2890,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
      "sk": "issuer",
      "flag": "added 8/24/26",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Premium on-property Internet Access",
@@ -2863,8 +2902,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
      "sk": "issuer",
      "flag": "added 8/24/26",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "No foreign transaction fees",
@@ -2875,8 +2914,8 @@
      "src": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
      "sk": "issuer",
      "flag": "added 8/24/26",
-     "src2": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
-     "verified": "2026-11-23"
+     "src2": "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
+     "verified": "2026-11-30"
     },
     {
      "n": "Airline transfer bonus (5k per 60k)",
@@ -2889,7 +2928,7 @@
      "src": "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/marriott-bonvoy-business-american-express-card/45094-9-0?key=tncBody&rwdFlag=rwd",
      "sk": "issuer",
      "flag": "added 8/31/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Amex Venue Collection 10% back",
@@ -2902,7 +2941,7 @@
      "sk": "issuer",
      "src": "https://www.americanexpress.com/en-us/benefits/membership/experiences/venues/concessions-enrollment/",
      "pp": 0,
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   },
@@ -2922,7 +2961,7 @@
      "how": "Auto-loads in Capital One Business Travel; apply at checkout, splittable. Expires at next account anniversary.",
      "src": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "10,000 anniversary miles",
@@ -2934,7 +2973,7 @@
      "how": "Posts automatically each anniversary (~$100 toward travel).",
      "src": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Capital One Lounges + Priority Pass",
@@ -2947,7 +2986,7 @@
      "src": "https://www.capitalone.com/credit-cards/disclosures/airport-lounge-terms/",
      "sk": "issuer",
      "flag": "re-verified 8/10/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Global Entry / TSA PreCheck credit",
@@ -2959,7 +2998,7 @@
      "how": "Up to $120 every 4 years; pay the fee with the card, credit posts within 2 cycles.",
      "src": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Hertz President's Circle",
@@ -2971,7 +3010,7 @@
      "how": "Enroll ONLY via the Hertz tile in Capital One's app/site Benefits tab \u2014 enrolling at hertz.com won't link. Active in 24\u201372h.",
      "src": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Premier Collection",
@@ -2983,7 +3022,7 @@
      "how": "$100 experience credit per Premier Collection booking + daily breakfast for 2 + upgrades when available, via Capital One Travel.",
      "src": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
      "sk": "issuer",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Earn rates + transfers",
@@ -2996,7 +3035,7 @@
      "src": "https://www.capitalone.com/learn-grow/money-management/venture-miles-transfer-partnerships/",
      "sk": "issuer",
      "flag": "Copa added (2:1.5) per page stamped November 2, 2026 \u00b7 19 airlines + 4 hotels \u00b7 AA refuted 10\u00d7",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Cell phone protection",
@@ -3009,7 +3048,7 @@
      "src": "https://ecm.capitalone.com/WCM/card/world-elite-business-mastercard.pdf",
      "sk": "issuer",
      "flag": "sourcing upgraded 8/10/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Lifestyle Collection $50 experience credit",
@@ -3021,7 +3060,7 @@
      "how": "Up to $50 experience credit applied at checkout by the hotel on qualifying charges, per Lifestyle Collection HOTEL booking made through Capital One Business Travel in the cardholder's name. Also includes complimentary Wi-Fi and, when available, room upgrade / early check-in / late check-out. NO daily breakfast -- footnote 6 restricts breakfast-for-two to Premier Collection bookings. Per booking, no annual cap stated, so it is not counted in the dashboard's fixed-credit total. \u26a0\ufe0f CORRECTED 9/14/26 \u2014 the \u201cor vacation-rental\u201d we carried was wrong. The $50 experience credit is HOTEL-ONLY. Capital One's page has \u201cLifestyle Collection hotel experience credit\u201d = 2 and \u201cLifestyle Collection vacation rental experience credit\u201d = 0 (controls: Lifestyle Collection = 8, Premier Collection = 20, \u201cvacation rental\u201d = 16). Lifestyle Collection VACATION RENTALS get only complimentary Wi-Fi and, when available, early check-in / late checkout \u2014 no experience credit. Premier Collection vacation rentals do get a $100 experience credit, which is a different row.",
      "sk": "issuer",
      "src": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Auto rental collision damage waiver",
@@ -3033,7 +3072,7 @@
      "how": "Auto rental collision damage waiver via Mastercard's MasterRental, max 31 consecutive days. \u26a0\ufe0f \"PRIMARY\" IS CONDITIONAL \u2014 recording it as unconditionally primary would be wrong. The Guide to Benefits pays primary only where \"the vehicle is rented primarily for business purposes or outside the cardholder's domiciled country\" (that clause sits at the end of the Coordination of Benefits section, NOT in the coverage section, which reads flatly \"We will pay for the following on a primary basis\"). \u26a0\ufe0f REFINED 8/24/26: business purpose is not merely the primary-vs-secondary trigger \u2014 it is a gate on coverage existing at all. Section A, \"To get coverage\": \"The rental vehicle must be rented primarily for business purposes, and You must initiate and then pay for the entire rental agreement... with your covered card.\" When coverage is secondary you must also decline the rental company's own waiver. \u26a0\ufe0f Excluded countries, verbatim: \"Republic of Ireland, Northern Ireland, Israel, Jamaica, Australia, Italy, and New Zealand\" \u2014 note it is REPUBLIC of Ireland (we had just \"Ireland\"), which is what makes the separate Northern Ireland entry non-redundant.",
      "sk": "issuer",
      "src": "https://ecm.capitalone.com/WCM/card/world-elite-business-mastercard.pdf",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     },
     {
      "n": "Extended warranty",
@@ -3045,7 +3084,7 @@
      "src": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
      "sk": "issuer",
      "flag": "added 10/20/26",
-     "verified": "2026-11-23"
+     "verified": "2026-11-30"
     }
    ]
   }
