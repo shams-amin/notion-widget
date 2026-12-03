@@ -1,36 +1,9 @@
 {
   "source": "https://frequentmiler.com/current-point-transfer-bonuses/",
-  "lastUpdated": "2026-12-02T11:46:26+00:00",
-  "count": 10,
-  "live": 7,
+  "lastUpdated": "2026-12-03T15:50:39+00:00",
+  "count": 8,
+  "live": 8,
   "bonuses": [
-    {
-      "from": "Chase Ultimate Rewards",
-      "to": "British Airways Avios",
-      "details": "30% transfer bonus from Chase Ultimate Rewards to British Airways Avios",
-      "pct": "30%",
-      "url": "https://frequentmiler.com/get-a-30-bonus-when-transferring-chase-ultimate-rewards-to-avios-programs-ba-iberia-aer-lingus/",
-      "start": "11/01/26",
-      "end": "12/01/26"
-    },
-    {
-      "from": "Chase Ultimate Rewards",
-      "to": "Iberia Avios",
-      "details": "30% transfer bonus from Chase Ultimate Rewards to Iberia Avios",
-      "pct": "30%",
-      "url": "https://frequentmiler.com/get-a-30-bonus-when-transferring-chase-ultimate-rewards-to-avios-programs-ba-iberia-aer-lingus/",
-      "start": "11/01/26",
-      "end": "12/01/26"
-    },
-    {
-      "from": "Chase Ultimate Rewards",
-      "to": "Aer Lingus Avios",
-      "details": "30% transfer bonus from Chase Ultimate Rewards to Aer Lingus Avios",
-      "pct": "30%",
-      "url": "https://frequentmiler.com/get-a-30-bonus-when-transferring-chase-ultimate-rewards-to-avios-programs-ba-iberia-aer-lingus/",
-      "start": "11/01/26",
-      "end": "12/01/26"
-    },
     {
       "from": "Chase Ultimate Rewards",
       "to": "IHG",
@@ -92,6 +65,15 @@
       "pct": "30%",
       "url": "https://frequentmiler.com/copa-added-as-new-capital-one-transfer-partner-21-5-30-launch-transfer-bonus/",
       "start": "11/02/26",
+      "end": "12/31/26"
+    },
+    {
+      "from": "Rove Miles",
+      "to": "Copa Airlines ConnectMiles",
+      "details": "Up to 55% transfer bonus from Rove Miles to Copa Airlines ConnectMiles",
+      "pct": "Up to 55%",
+      "url": "https://frequentmiler.com/rove-black-friday-promos-up-to-55-transfer-bonuses-10x-loyalty-eligible-hotel-bookings-double-qualifying-miles-more/",
+      "start": "11/26/26",
       "end": "12/31/26"
     }
   ]
