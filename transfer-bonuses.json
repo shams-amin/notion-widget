@@ -1,18 +1,9 @@
 {
   "source": "https://frequentmiler.com/current-point-transfer-bonuses/",
-  "lastUpdated": "2026-12-14T04:22:17+00:00",
+  "lastUpdated": "2026-12-15T10:47:06+00:00",
   "count": 6,
   "live": 5,
   "bonuses": [
-    {
-      "from": "Amex Membership Rewards",
-      "to": "Marriott Bonvoy",
-      "details": "35% transfer bonus from Amex Membership Rewards to Marriott Bonvoy",
-      "pct": "35%",
-      "url": "https://frequentmiler.com/35-percent-transfer-bonus-american-express-membership-rewards-marriott-bonvoy/",
-      "start": "10/20/26",
-      "end": "12/10/26"
-    },
     {
       "from": "Capital One Miles",
       "to": "Qatar Privilege Club Avios",
@@ -56,6 +47,15 @@
       "pct": "Up to 55%",
       "url": "https://frequentmiler.com/rove-black-friday-promos-up-to-55-transfer-bonuses-10x-loyalty-eligible-hotel-bookings-double-qualifying-miles-more/",
       "start": "11/26/26",
+      "end": "12/31/26"
+    },
+    {
+      "from": "Amex Membership Rewards",
+      "to": "Hilton",
+      "details": "30% transfer bonus from Amex Membership Rewards to Hilton",
+      "pct": "30%",
+      "url": "",
+      "start": "12/14/26",
       "end": "12/31/26"
     }
   ]
