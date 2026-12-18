@@ -1,15 +1,15 @@
 {
   "source": "https://frequentmiler.com/current-point-transfer-bonuses/",
-  "lastUpdated": "2026-12-17T18:24:26+00:00",
-  "count": 5,
-  "live": 5,
+  "lastUpdated": "2026-12-18T18:05:20+00:00",
+  "count": 6,
+  "live": 6,
   "bonuses": [
     {
       "from": "Rove Miles",
       "to": "Turkish Airlines Miles & Smiles",
       "details": "Up to 65% transfer bonus from Rove Miles to Turkish Airlines Miles & Smiles",
       "pct": "Up to 65%",
-      "url": "",
+      "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
       "start": "12/17/26",
       "end": "12/24/26"
     },
@@ -48,6 +48,15 @@
       "url": "https://frequentmiler.com/amex-membership-rewards-hilton-honors-30-percent-transfer-bonus/",
       "start": "12/14/26",
       "end": "12/31/26"
+    },
+    {
+      "from": "PayRewards Points",
+      "to": "JetBlue",
+      "details": "40% transfer bonus from PayRewards Points to JetBlue",
+      "pct": "40%",
+      "url": "https://frequentmiler.com/payrewards-adds-jetblue-as-a-transfer-partner-with-a-40-transfer-bonus/",
+      "start": "12/17/26",
+      "end": "01/15/27"
     }
   ]
 }
