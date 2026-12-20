@@ -1,8 +1,8 @@
 {
   "source": "https://frequentmiler.com/current-point-transfer-bonuses/",
-  "lastUpdated": "2026-12-18T18:05:20+00:00",
-  "count": 6,
-  "live": 6,
+  "lastUpdated": "2026-12-20T17:43:51+00:00",
+  "count": 7,
+  "live": 7,
   "bonuses": [
     {
       "from": "Rove Miles",
@@ -10,6 +10,15 @@
       "details": "Up to 65% transfer bonus from Rove Miles to Turkish Airlines Miles & Smiles",
       "pct": "Up to 65%",
       "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+      "start": "12/17/26",
+      "end": "12/24/26"
+    },
+    {
+      "from": "Rove Miles",
+      "to": "JAL (Japan Airlines) Mileage Bank",
+      "details": "Up to 65% transfer bonus from Rove Miles to JAL (Japan Airlines) Mileage Bank",
+      "pct": "Up to 65%",
+      "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
       "start": "12/17/26",
       "end": "12/24/26"
     },
