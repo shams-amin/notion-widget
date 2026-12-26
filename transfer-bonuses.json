@@ -1,27 +1,9 @@
 {
   "source": "https://frequentmiler.com/current-point-transfer-bonuses/",
-  "lastUpdated": "2026-12-25T19:17:48+00:00",
-  "count": 7,
-  "live": 5,
+  "lastUpdated": "2026-12-26T18:03:58+00:00",
+  "count": 6,
+  "live": 6,
   "bonuses": [
-    {
-      "from": "Rove Miles",
-      "to": "Turkish Airlines Miles & Smiles",
-      "details": "Up to 65% transfer bonus from Rove Miles to Turkish Airlines Miles & Smiles",
-      "pct": "Up to 65%",
-      "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
-      "start": "12/17/26",
-      "end": "12/24/26"
-    },
-    {
-      "from": "Rove Miles",
-      "to": "JAL (Japan Airlines) Mileage Bank",
-      "details": "Up to 65% transfer bonus from Rove Miles to JAL (Japan Airlines) Mileage Bank",
-      "pct": "Up to 65%",
-      "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
-      "start": "12/17/26",
-      "end": "12/24/26"
-    },
     {
       "from": "Chase Ultimate Rewards",
       "to": "Virgin Atlantic Flying Club",
@@ -56,6 +38,15 @@
       "pct": "30%",
       "url": "https://frequentmiler.com/amex-membership-rewards-hilton-honors-30-percent-transfer-bonus/",
       "start": "12/14/26",
+      "end": "12/31/26"
+    },
+    {
+      "from": "Rove Miles",
+      "to": "JAL (Japan Airlines) Mileage Bank",
+      "details": "Up to 65% transfer bonus from Rove Miles to JAL (Japan Airlines) Mileage Bank",
+      "pct": "Up to 65%",
+      "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+      "start": "12/17/26",
       "end": "12/31/26"
     },
     {
