@@ -1,54 +1,9 @@
 {
   "source": "https://frequentmiler.com/current-point-transfer-bonuses/",
-  "lastUpdated": "2026-12-31T20:30:34+00:00",
-  "count": 6,
-  "live": 5,
+  "lastUpdated": "2027-01-01T20:51:00+00:00",
+  "count": 1,
+  "live": 1,
   "bonuses": [
-    {
-      "from": "Chase Ultimate Rewards",
-      "to": "Virgin Atlantic Flying Club",
-      "details": "40% transfer bonus from Chase Ultimate Rewards to Virgin Atlantic Flying Club",
-      "pct": "40%",
-      "url": "https://frequentmiler.com/40-percent-transfer-bonus-chase-ultimate-rewards-virgin-atlantic-flying-club/",
-      "start": "11/17/26",
-      "end": "12/30/26"
-    },
-    {
-      "from": "Capital One Miles",
-      "to": "Copa Airlines ConnectMiles",
-      "details": "30% transfer bonus from Capital One Miles to Copa Airlines ConnectMiles",
-      "pct": "30%",
-      "url": "https://frequentmiler.com/copa-added-as-new-capital-one-transfer-partner-21-5-30-launch-transfer-bonus/",
-      "start": "11/02/26",
-      "end": "12/31/26"
-    },
-    {
-      "from": "Rove Miles",
-      "to": "Copa Airlines ConnectMiles",
-      "details": "Up to 55% transfer bonus from Rove Miles to Copa Airlines ConnectMiles",
-      "pct": "Up to 55%",
-      "url": "https://frequentmiler.com/rove-black-friday-promos-up-to-55-transfer-bonuses-10x-loyalty-eligible-hotel-bookings-double-qualifying-miles-more/",
-      "start": "11/26/26",
-      "end": "12/31/26"
-    },
-    {
-      "from": "Amex Membership Rewards",
-      "to": "Hilton",
-      "details": "30% transfer bonus from Amex Membership Rewards to Hilton",
-      "pct": "30%",
-      "url": "https://frequentmiler.com/amex-membership-rewards-hilton-honors-30-percent-transfer-bonus/",
-      "start": "12/14/26",
-      "end": "12/31/26"
-    },
-    {
-      "from": "Rove Miles",
-      "to": "JAL (Japan Airlines) Mileage Bank",
-      "details": "Up to 65% transfer bonus from Rove Miles to JAL (Japan Airlines) Mileage Bank",
-      "pct": "Up to 65%",
-      "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
-      "start": "12/17/26",
-      "end": "12/31/26"
-    },
     {
       "from": "PayRewards Points",
       "to": "JetBlue",
